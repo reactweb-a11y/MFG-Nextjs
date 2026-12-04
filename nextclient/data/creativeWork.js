@@ -1,0 +1,66 @@
+// Add new portfolio projects here. Homepage shows the first three.
+export const creativeWork = [
+  {
+    pillar: "Branding",
+    ind: "HEALTHCARE",
+    title: "A calmer identity for a multi-location health network",
+    tags: ["Brand Strategy", "Identity"],
+    img: "Identity system",
+  },
+  {
+    pillar: "Performance",
+    ind: "DENTAL · PHOENIX",
+    title: "Filling chairs across a growing dental group",
+    tags: ["SEM", "Local SEO"],
+    img: "Campaign dashboard",
+  },
+  {
+    pillar: "Creative",
+    ind: "FMCG",
+    title: "A festive TVC and packaging refresh",
+    tags: ["TVC", "Packaging"],
+    img: "TVC still",
+  },
+  {
+    pillar: "Branding",
+    ind: "FINANCIAL SERVICES",
+    title: "Brand architecture for a merged lender",
+    tags: ["Architecture", "Guidelines"],
+    img: "Brand hierarchy",
+  },
+  {
+    pillar: "Creative",
+    ind: "TRAVEL",
+    title: "Motion explainers for a booking platform",
+    tags: ["2D Animation", "Social"],
+    img: "Animation frames",
+  },
+  {
+    pillar: "Performance",
+    ind: "REAL ESTATE · BAY AREA",
+    title: "Lead generation for a new residential launch",
+    tags: ["Paid Social", "Email"],
+    img: "Ad set",
+  },
+  {
+    pillar: "Creative",
+    ind: "FOOD & BEVERAGE",
+    title: "Menu, print and OOH for a restaurant chain",
+    tags: ["Print Ads", "OOH"],
+    img: "Outdoor poster",
+  },
+  {
+    pillar: "Branding",
+    ind: "NON-PROFIT",
+    title: "Campaign platform for a public awareness drive",
+    tags: ["Campaign Ideation"],
+    img: "Campaign key visual",
+  },
+  {
+    pillar: "Performance",
+    ind: "SAAS",
+    title: "Content engine for a B2B software brand",
+    tags: ["Content", "SEO"],
+    img: "Editorial layouts",
+  },
+];

@@ -15,31 +15,37 @@ const P = {
       items: [
         {
           t: "Logo Designing",
+          go: "/creative/services/logo-design",
           d: "Distinctive marks built to scale from favicon to signage.",
           out: ["Logo suite", "Usage rules", "Source files"],
         },
         {
           t: "UI / UX Designing",
+          go: "/creative/services/ui-ux-design",
           d: "Research-led interfaces for sites and apps that convert.",
           out: ["User flows", "Hi-fi screens", "Prototype"],
         },
         {
           t: "Creative Designing",
+          go: "/creative/services/creative-design",
           d: "Campaign key visuals, social, packaging and collateral.",
           out: ["Key visuals", "Social kits", "Packaging"],
         },
         {
           t: "2D / 3D Animation",
+          go: "/creative/services/2d-3d-animation",
           d: "Explainers and motion systems that make complex simple.",
           out: ["Storyboards", "Motion", "Explainers"],
         },
         {
           t: "Corporate Films & TVCs",
+          go: "/creative/services/corporate-films-tvcs",
           d: "Script-to-screen production for brand films and broadcast.",
           out: ["Script", "Production", "Edits & cutdowns"],
         },
         {
           t: "Print Ads",
+          go: "/creative/services/print-advertising",
           d: "Press, outdoor and point-of-sale that read in a glance.",
           out: ["Press ads", "OOH", "POS"],
         },
@@ -58,26 +64,31 @@ const P = {
       items: [
         {
           t: "Brand Strategy",
+          go: "/creative/services/brand-strategy",
           d: "Positioning, audience insight and a story worth repeating.",
           out: ["Research", "Positioning", "Messaging"],
         },
         {
           t: "Brand Identity",
+          go: "/creative/services/brand-identity",
           d: "Visual and verbal identity systems, built to flex.",
           out: ["Identity system", "Voice", "Templates"],
         },
         {
           t: "Brand Guidelines",
+          go: "/creative/services/brand-guidelines",
           d: "Clear, usable rules that keep every team on-brand.",
           out: ["Guidelines", "Asset library", "Training"],
         },
         {
           t: "Brand Architecture",
+          go: "/creative/services/brand-architecture",
           d: "Order for portfolios, sub-brands and acquisitions.",
           out: ["Portfolio audit", "Naming", "Hierarchy"],
         },
         {
           t: "Campaign Ideation",
+          go: "/creative/services/campaign-ideation",
           d: "Big platform ideas that travel across every channel.",
           out: ["Concepts", "Platform idea", "Roll-out plan"],
         },
@@ -96,26 +107,31 @@ const P = {
       items: [
         {
           t: "Search Engine Marketing",
+          go: "/creative/services/search-engine-marketing",
           d: "Paid search that captures demand at the right cost.",
           out: ["Google Ads", "Bing", "Landing pages"],
         },
         {
           t: "Search Engine Optimization",
+          go: "/creative/services/search-engine-optimization",
           d: "Technical, content and local SEO that compounds.",
           out: ["Audit", "Content plan", "Local SEO"],
         },
         {
           t: "Social Media Advertising",
+          go: "/creative/services/social-media-advertising",
           d: "Paid social built on creative testing.",
           out: ["Meta", "LinkedIn", "TikTok"],
         },
         {
           t: "Email Marketing",
+          go: "/creative/services/email-marketing",
           d: "Lifecycle journeys that nurture and retain.",
           out: ["Automations", "Templates", "Reporting"],
         },
         {
           t: "Content Marketing",
+          go: "/creative/services/content-marketing",
           d: "Editorial programs that earn trust and traffic.",
           out: ["Strategy", "Articles", "Video"],
         },

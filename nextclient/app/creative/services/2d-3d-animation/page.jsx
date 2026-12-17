@@ -123,7 +123,7 @@ export default function Page() {
                     </div>
                 </div>
             </section>
-            <SelectedWork pillar={service.hero.eyebrow.split(" · ")[0]} />
+            <SelectedWork category="2d-3d-animation" />
             <Questions {...service.questions} />
             <Related items={service.related} />
             <TalkToOurTeam {...service.cta} />

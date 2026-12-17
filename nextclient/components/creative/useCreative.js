@@ -139,7 +139,14 @@ const P = {
     },
   };
 
-const WORK = creativeWork;
+// Related case studies use the exact service slugs in creativeWork.js.
+export function getRelatedWork(category) {
+  if (!category) return [];
+
+  return creativeWork.filter(
+    (work) => Array.isArray(work.services) && work.services.includes(category)
+  );
+}
 
 const PLANS = {
     brand: {
@@ -360,13 +367,14 @@ function buildValues(props, st, updateState) {
         "Haldiram's",
         "PerkinElmer",
       ],
-      featured: WORK.slice(0, 3),
+      featured: creativeWork.slice(0, 3),
+      relatedWork: getRelatedWork(props.workCategory),
       filters: ["All", "Creative", "Branding", "Performance"].map((f) => ({
         label: f,
         pick: () => updateState({ filter: f }),
         ...chip(st.filter === f),
       })),
-      workList: WORK.filter(
+      workList: creativeWork.filter(
         (w) => st.filter === "All" || w.pillar === st.filter,
       ),
       phases: [

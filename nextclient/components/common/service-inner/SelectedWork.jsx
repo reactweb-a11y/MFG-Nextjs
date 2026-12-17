@@ -2,12 +2,15 @@
 
 import React from "react";
 import Link from "next/link";
-import { creativeWork } from "@/data/creativeWork";
+import { getRelatedWork } from "@/components/creative/useCreative";
 
 
-function CreativeWork({ pillar }) {
-  const projects = creativeWork.filter((w) => !pillar || w.pillar.toLowerCase() === pillar.toLowerCase());
+function CreativeWork({ category }) {
+  const projects = getRelatedWork(category).slice(0, 3);
   const goWork = "/creative/work";
+
+  // Do not show random case studies or an empty section when no service matches.
+  if (projects.length === 0) return null;
   return (
     <section style={{ background: "#0A1626", color: "#fff" }}>
       <div
@@ -35,7 +38,7 @@ function CreativeWork({ pillar }) {
                 color: "#00BFA6",
               }}
             >
-              {"02 — SELECTED WORK"}
+              {category ? "02 — RELATED WORK" : "02 — SELECTED WORK"}
             </div>
             <h2
               style={{
@@ -82,7 +85,7 @@ function CreativeWork({ pillar }) {
             gap: "28px",
           }}
         >
-          {(projects.length ? projects : creativeWork).slice(0, 3).map((w, index) => (
+          {projects.map((w, index) => (
             <React.Fragment key={index}>
               <Link
                 href={goWork}
@@ -144,7 +147,7 @@ function CreativeWork({ pillar }) {
                   {w.title}
                 </div>
                 <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-                  {w.tags.map((t, index) => (
+                  {(w.tags ?? []).map((t, index) => (
                     <React.Fragment key={index}>
                       <span
                         style={{
@@ -383,6 +386,8 @@ function ITWork() {
   );
 }
 
-export default function SelectedWork({ site = "creative", pillar }) {
-  return site === "it-solutions" ? <ITWork /> : <CreativeWork pillar={pillar} />;
+export default function SelectedWork({ site = "creative", category }) {
+  return site === "it-solutions"
+    ? <ITWork />
+    : <CreativeWork category={category} />;
 }

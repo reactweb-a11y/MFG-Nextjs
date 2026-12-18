@@ -112,7 +112,7 @@ export default function IndustriesPage(props = {}) {
                     {i.d}
                   </div>
                   <Link
-                    href={goContact}
+                    href={i.l}
                     style={{ fontWeight: "600", fontSize: "14px" }}
                   >
                     {"Talk to an industry lead →"}

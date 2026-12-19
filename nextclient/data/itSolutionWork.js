@@ -6,7 +6,7 @@ export const itSolutionWork = [
     title: "Patient portal rebuilt for accessibility and speed",
     tags: ["Web", "508"],
     img: "Portal screens",
-    c: "#0D5BD7",
+    c: "blue",
     services: ["web-development"],
   },
   {
@@ -14,7 +14,7 @@ export const itSolutionWork = [
     title: "CRM consolidation for a multi-branch lender",
     tags: ["CRM", "Data"],
     img: "CRM dashboard",
-    c: "#00BFA6",
+    c: "teal",
     services: ["crm-development", "database-management-mining"],
   },
   {
@@ -22,7 +22,7 @@ export const itSolutionWork = [
     title: "Cloud migration with zero downtime",
     tags: ["Cloud", "Security"],
     img: "Architecture diagram",
-    c: "#FFC400",
+    c: "yellow",
     services: ["cloud-computing", "cyber-security"],
   },
 ];

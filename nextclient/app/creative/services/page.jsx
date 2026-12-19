@@ -1,12 +1,12 @@
 "use client";
+
 import React from "react";
 import Link from "next/link";
-
 const pillars = [
   {
     n: "01",
     name: "Creative Solutions",
-    color: "#FF5A4D",
+    color: "coral",
     outcome: "ATTENTION",
     line: "Ideas made visible — marks, interfaces, films and print people remember.",
     items: [
@@ -45,7 +45,7 @@ const pillars = [
   {
     n: "02",
     name: "Branding Solutions",
-    color: "#0D5BD7",
+    color: "blue",
     outcome: "CLARITY",
     line: "Positioning, identity and systems that make every touchpoint unmistakably yours.",
     items: [
@@ -79,7 +79,7 @@ const pillars = [
   {
     n: "03",
     name: "Performance Marketing",
-    color: "#00BFA6",
+    color: "teal",
     outcome: "GROWTH",
     line: "Search, social, email and content — engineered for measurable ROI.",
     items: [
@@ -111,181 +111,48 @@ const pillars = [
     ],
   },
 ];
-
 export default function ServicesPage() {
   return (
     <>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          padding: "clamp(56px,9vw,96px) clamp(18px,4vw,32px) 40px",
-          width: "100%",
-        }}
-      >
-        <div
-          style={{
-            font: "500 12px 'IBM Plex Mono'",
-            letterSpacing: ".08em",
-            color: "#0D5BD7",
-          }}
-        >
-          {"SERVICES"}
-        </div>
-        <h1
-          style={{
-            font: "700 clamp(44px,5.4vw,76px)/1.02 'Outfit'",
-            letterSpacing: "-.03em",
-            margin: "20px 0 0",
-            maxWidth: "980px",
-            textWrap: "balance",
-          }}
-        >
+      <section className="ui-container-56-2">
+        <div className="ui-eyebrow-blue-4">{"SERVICES"}</div>
+        <h1 className="creative-services-page-title">
           {"Sixteen services. "}
-          <span style={{ color: "#FF5A4D" }}>{"Three"}</span>
+          <span className="ui-text-coral">{"Three"}</span>
           {" outcomes: clarity, attention, growth."}
         </h1>
       </section>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          padding: "40px clamp(18px,4vw,32px) clamp(56px,9vw,120px)",
-          width: "100%",
-          display: "grid",
-          gap: "24px",
-        }}
-      >
+      <section className="creative-services-content-section">
         {pillars.map((p, index) => (
           <React.Fragment key={index}>
-            <div
-              style={{
-                background: "#fff",
-                border: "1px solid #E1DDD3",
-                borderRadius: "16px",
-                padding: "clamp(22px,4vw,40px)",
-                display: "grid",
-                gridTemplateColumns:
-                  "repeat(auto-fit,minmax(min(100%,360px),1fr))",
-                gap: "40px",
-              }}
-            >
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "18px",
-                }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    gap: "14px",
-                    alignItems: "center",
-                  }}
-                >
+            <div className="creative-services-grid">
+              <div className="creative-services-stack">
+                <div className="creative-services-row">
                   <span
-                    style={{
-                      width: "14px",
-                      height: "14px",
-                      borderRadius: "50%",
-                      background: p.color,
-                    }}
+                    className="creative-services-shape"
+                    data-tone={p.color}
                   ></span>
-                  <span
-                    style={{
-                      font: "500 12px 'IBM Plex Mono'",
-                      color: "#5B6675",
-                      letterSpacing: ".06em",
-                    }}
-                  >
+                  <span className="creative-services-label">
                     {p.n}
                     {" — "}
                     {p.outcome}
                   </span>
                 </div>
-                <div
-                  style={{
-                    font: "500 40px/1.05 'Outfit'",
-                    letterSpacing: "-.025em",
-                  }}
-                >
-                  {p.name}
-                </div>
-                <div
-                  style={{
-                    fontSize: "17px",
-                    lineHeight: "1.6",
-                    color: "#4A5565",
-                    maxWidth: "440px",
-                  }}
-                >
-                  {p.line}
-                </div>
+                <div className="creative-services-eyebrow-2">{p.name}</div>
+                <div className="creative-services-text">{p.line}</div>
               </div>
-              <div
-                style={{
-                  display: "grid",
-                  gridTemplateColumns:
-                    "repeat(auto-fill,minmax(min(100%,220px),1fr))",
-                  gap: "1px",
-                  background: "#ECE8DF",
-                  border: "1px solid #ECE8DF",
-                  borderRadius: "10px",
-                  overflow: "hidden",
-                }}
-              >
+              <div className="creative-services-grid-2">
                 {p.items.map((it) => (
                   <Link
                     key={it.go}
                     href={it.go}
-                    style={{
-                      background: "#FBFAF7",
-                      padding: "20px",
-                      display: "flex",
-                      flexDirection: "column",
-                      gap: "8px",
-                      color: "#0A1626",
-                      textDecoration: "none",
-                      transition: "background .25s ease",
-                      cursor: "pointer",
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.background = "#EEF3FF";
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.background = "#FBFAF7";
-                    }}
+                    className="creative-services-action-link"
                   >
-                    <div
-                      style={{
-                        font: "500 16px/1.3 'Outfit'",
-                      }}
-                    >
-                      {it.t}
-                    </div>
+                    <div className="creative-services-text-2">{it.t}</div>
 
-                    <div
-                      style={{
-                        fontSize: "14px",
-                        lineHeight: "1.5",
-                        color: "#5B6675",
-                      }}
-                    >
-                      {it.d}
-                    </div>
+                    <div className="creative-services-text-3">{it.d}</div>
 
-                    <div
-                      style={{
-                        marginTop: "auto",
-                        paddingTop: "12px",
-                        fontSize: "13px",
-                        fontWeight: "600",
-                        color: "#0D5BD7",
-                      }}
-                    >
-                      Learn more →
-                    </div>
+                    <div className="creative-services-text-4">Learn more →</div>
                   </Link>
                 ))}
               </div>
@@ -294,115 +161,18 @@ export default function ServicesPage() {
         ))}
       </section>
 
-      <section
-        style={{ padding: "0 clamp(18px,4vw,32px) clamp(56px,9vw,100px)" }}
-      >
-        <div
-          style={{
-            maxWidth: "1320px",
-            margin: "0 auto",
-            background: "#FF5A4D",
-            color: "#fff",
-            borderRadius: "18px",
-            padding: "clamp(36px,6vw,72px) clamp(22px,5vw,56px)",
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "32px",
-            alignItems: "center",
-            justifyContent: "space-between",
-            position: "relative",
-            overflow: "hidden",
-          }}
-        >
-          <div
-            style={{
-              position: "absolute",
-              right: "-80px",
-              top: "-80px",
-              width: "360px",
-              height: "360px",
-              borderRadius: "50%",
-              border: "1px solid rgba(255,255,255,.25)",
-            }}
-          ></div>
-          <div
-            style={{
-              position: "absolute",
-              right: "30px",
-              bottom: "-60px",
-              width: "160px",
-              height: "160px",
-              borderRadius: "50%",
-              background: "#FFC400",
-            }}
-          ></div>
-          <div
-            style={{
-              position: "absolute",
-              right: "150px",
-              bottom: "-90px",
-              width: "120px",
-              height: "120px",
-              borderRadius: "50%",
-              background: "#0D5BD7",
-            }}
-          ></div>
-          <div
-            style={{
-              position: "absolute",
-              right: "250px",
-              top: "-50px",
-              width: "90px",
-              height: "90px",
-              borderRadius: "50%",
-              background: "#00BFA6",
-            }}
-          ></div>
-          <h2
-            style={{
-              position: "relative",
-              font: "700 clamp(34px,3.8vw,56px)/1.04 'Outfit'",
-              letterSpacing: "-.03em",
-              margin: "0",
-              maxWidth: "720px",
-              textWrap: "balance",
-            }}
-          >
+      <section className="ui-section-2">
+        <div className="ui-container-36">
+          <div className="ui-decoration-360"></div>
+          <div className="ui-decoration-yellow"></div>
+          <div className="ui-decoration-blue"></div>
+          <div className="ui-decoration-teal"></div>
+          <h2 className="ui-section-title-8">
             {"Your brand has a next chapter. Let's write it."}
           </h2>
           <Link
             href="/creative/contact"
-            style={{
-              position: "relative",
-              padding: "18px 26px",
-              background: "#fff",
-              color: "#0A1626",
-              borderRadius: "8px",
-              fontWeight: "600",
-              fontSize: "16px",
-            }}
-            onMouseEnter={(e) =>
-              Object.assign(e.currentTarget.style, {
-                background: "#0A1626",
-                color: "#fff",
-              })
-            }
-            onMouseLeave={(e) => {
-              const base = {
-                position: "relative",
-                padding: "18px 26px",
-                background: "#fff",
-                color: "#0A1626",
-                borderRadius: "8px",
-                fontWeight: "600",
-                fontSize: "16px",
-              };
-              Object.keys({ background: "#0A1626", color: "#fff" }).forEach(
-                (k) => {
-                  e.currentTarget.style[k] = base[k] ?? "";
-                },
-              );
-            }}
+            className="ui-button-light-interactive"
           >
             {"Book a free growth audit →"}
           </Link>

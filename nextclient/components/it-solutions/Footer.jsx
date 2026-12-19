@@ -1,80 +1,27 @@
 "use client";
+
 import Link from "next/link";
 export default function Footer(props = {}) {
   return (
     <>
-      <footer
-        style={{
-          background: "#0B1220",
-          color: "rgba(255,255,255,.6)",
-          marginTop: "auto",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1320px",
-            margin: "0 auto",
-            padding: "56px clamp(18px,4vw,32px) clamp(18px,4vw,32px)",
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,200px),1fr))",
-            gap: "32px",
-            fontSize: "14.5px",
-            lineHeight: "1.9",
-          }}
-        >
+      <footer className="it-footer-footer">
+        <div className="it-footer-container">
           <div>
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: "12px",
-                marginBottom: "12px",
-              }}
+            <Link
+              href="/it-solutions"
+              aria-label="Mind Frame Global Home"
+              className="ui-link-3"
             >
-              <span
-                style={{
-                  width: "44px",
-                  height: "44px",
-                  borderRadius: "10px",
-                  background: "#fff",
-                  display: "grid",
-                  placeItems: "center",
-                }}
-              >
-                <img
-                  src={"/assets/mf-icon.png"}
-                  alt={""}
-                  style={{ width: "34px", display: "block" }}
-                  onError={(e) => {
-                    e.currentTarget.style.visibility = "hidden";
-                  }}
-                />
-              </span>
-              <span
-                style={{ display: "flex", flexDirection: "column", gap: "5px" }}
-              >
-                <span style={{ font: "800 18px/1 'Outfit'", color: "#fff" }}>
-                  {"MIND FRAME"}
-                </span>
-                <span
-                  style={{
-                    font: "600 10px/1 'Outfit'",
-                    letterSpacing: ".42em",
-                    color: "#00BFA6",
-                  }}
-                >
-                  {"IT SOLUTIONS"}
-                </span>
-              </span>
-            </div>
+              <img
+                src="/assets/mind_frame_global-logo.png"
+                alt="Mind Frame Global"
+                className="ui-brand-logo"
+              />
+            </Link>
             {"Secure technology for agencies and enterprises."}
           </div>
           <div>
-            <div
-              style={{ color: "#fff", fontWeight: "600", marginBottom: "6px" }}
-            >
-              {"Build"}
-            </div>
+            <div className="it-footer-block">{"Build"}</div>
             {"Web Development"}
             <br />
             {"Mobile Apps"}
@@ -84,11 +31,7 @@ export default function Footer(props = {}) {
             {"SaaS Development"}
           </div>
           <div>
-            <div
-              style={{ color: "#fff", fontWeight: "600", marginBottom: "6px" }}
-            >
-              {"Run & Secure"}
-            </div>
+            <div className="it-footer-block">{"Run & Secure"}</div>
             {"Cloud Computing"}
             <br />
             {"Cyber Security"}
@@ -98,12 +41,8 @@ export default function Footer(props = {}) {
             {"Managed Services"}
           </div>
           <div>
-            <div
-              style={{ color: "#fff", fontWeight: "600", marginBottom: "6px" }}
-            >
-              {"Mind Frame Global"}
-            </div>
-            <Link href={"/creative"} style={{ color: "#FFC400" }}>
+            <div className="it-footer-block">{"Mind Frame Global"}</div>
+            <Link href={"/creative"} className="ui-text-yellow">
               {"Creative & Marketing Hub →"}
             </Link>
             <br />
@@ -112,19 +51,7 @@ export default function Footer(props = {}) {
             {"Careers"}
           </div>
         </div>
-        <div
-          style={{
-            maxWidth: "1320px",
-            margin: "0 auto",
-            padding: "18px clamp(18px,4vw,32px) 30px",
-            borderTop: "1px solid rgba(255,255,255,.08)",
-            display: "flex",
-            justifyContent: "space-between",
-            flexWrap: "wrap",
-            gap: "10px",
-            font: "400 12px 'IBM Plex Mono'",
-          }}
-        >
+        <div className="it-footer-container-2">
           <span>{"© 2026 Mind Frame Global LLC"}</span>
           <span>{"Accessibility · Privacy · Vulnerability Disclosure"}</span>
         </div>

@@ -8,88 +8,42 @@ import useHeaderNavigation from "./common/useHeaderNavigation";
 // ========================================
 
 const goHome = "/";
-
 const showNavigation = false;
 const showCTA = false;
-
 const nav = [
-  { label: "Home", href: goHome },
-  { label: "Creative Solutions", href: "/creative-solutions" },
-  { label: "IT Solutions", href: "/it-solutions" },
+  {
+    label: "Home",
+    href: goHome,
+  },
+  {
+    label: "Creative Solutions",
+    href: "/creative-solutions",
+  },
+  {
+    label: "IT Solutions",
+    href: "/it-solutions",
+  },
 ];
-
 const cta = {
   label: "Contact Us",
   href: "/contact",
 };
-
 export default function HomeHeader() {
-  const {
-    pathname,
-    wide,
-    narrow,
-    menuOpen,
-    hovered,
-    setHovered,
-    ctaHovered,
-    setCtaHovered,
-    toggleMenu,
-    closeMenu,
-  } = useHeaderNavigation(1024, { resetCtaOnRoute: false });
+  const { pathname, wide, narrow, menuOpen, toggleMenu, closeMenu } =
+    useHeaderNavigation(1024);
 
   // Active navigation
   const isActive = (href) => {
     if (href === goHome) {
       return pathname === goHome;
     }
-
     return pathname === href || pathname?.startsWith(`${href}/`);
   };
-
   const hasNavigation = showNavigation || showCTA;
 
   // ========================================
-  // REUSABLE INLINE STYLES
+  // NAVIGATION
   // ========================================
-
-  const navStyle = (href) => ({
-    padding: "9px 13px",
-    borderRadius: "8px",
-    color: isActive(href) || hovered === href ? "#0D5BD7" : "#2A3445",
-    background: isActive(href) || hovered === href ? "#EEF3FF" : "transparent",
-    fontSize: "15px",
-    fontWeight: isActive(href) ? 600 : 500,
-    textDecoration: "none",
-    transition: "background .2s ease, color .2s ease",
-    whiteSpace: "nowrap",
-  });
-
-  const mobileNavStyle = (href) => ({
-    padding: "14px 12px",
-    borderRadius: "8px",
-    borderBottom: "1px solid #EDF1F7",
-    color: isActive(href) ? "#0D5BD7" : "#0B1220",
-    background: isActive(href) ? "#EEF3FF" : "transparent",
-    font: "600 18px 'Outfit', sans-serif",
-    textDecoration: "none",
-  });
-
-  const ctaStyle = {
-    padding: "13px 20px",
-    background: ctaHovered || isActive(cta.href) ? "#0A4BB5" : "#0D5BD7",
-    borderRadius: "10px",
-    color: "#fff",
-    fontSize: "15px",
-    fontWeight: "600",
-    display: "flex",
-    gap: "10px",
-    alignItems: "center",
-    justifyContent: "center",
-    textDecoration: "none",
-    boxShadow: "0 8px 20px rgba(13,91,215,.3)",
-    transition: "background .2s ease",
-    whiteSpace: "nowrap",
-  };
 
   // ========================================
   // HEADER
@@ -97,106 +51,47 @@ export default function HomeHeader() {
 
   return (
     <>
-      <header
-        style={{
-          background: "#fff",
-          position: "sticky",
-          top: "0",
-          zIndex: 20,
-          boxShadow: "0 1px 0 #E5E9F2",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1440px",
-            margin: "0 auto",
-            padding: "18px clamp(18px,4vw,36px)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            gap: "20px",
-            flexWrap: "wrap",
-          }}
-        >
+      <header className="ui-header-white">
+        <div className="home-header-container">
           {/* ================================
               BRAND LOGO
-          ================================ */}
+           ================================ */}
 
           <Link
             href={goHome}
             onClick={closeMenu}
             aria-label="Mind Frame Global Home"
-            style={{
-              display: "flex",
-              alignItems: "center",
-              flexShrink: 0,
-              textDecoration: "none",
-            }}
+            className="ui-link"
           >
             <img
               src="/assets/mind_frame_global-logo.png"
               alt="Mind Frame Global"
-              style={{
-                width: "clamp(160px,18vw,220px)",
-                height: "auto",
-                objectFit: "contain",
-                display: "block",
-              }}
+              className="ui-brand-logo-2"
             />
           </Link>
 
           {/* ================================
               DEFAULT GATEWAY TEXT
-          ================================ */}
+           ================================ */}
 
           {!hasNavigation && (
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono', monospace",
-                letterSpacing: ".08em",
-                color: "#5B6675",
-              }}
-            >
-              CHOOSE YOUR FRAME OF MIND
-            </div>
+            <div className="home-header-eyebrow">CHOOSE YOUR FRAME OF MIND</div>
           )}
 
           {/* ================================
               DESKTOP NAVIGATION
-          ================================ */}
+           ================================ */}
 
           {hasNavigation && wide && (
-            <div
-              style={{
-                display: "flex",
-                gap: "18px",
-                alignItems: "center",
-              }}
-            >
+            <div className="ui-row-center-18">
               {showNavigation && (
-                <nav
-                  aria-label="Main Navigation"
-                  style={{
-                    display: "flex",
-                    gap: "4px",
-                    flexWrap: "wrap",
-                    alignItems: "center",
-                    fontSize: "15px",
-                    fontWeight: "500",
-                  }}
-                >
+                <nav aria-label="Main Navigation" className="ui-row-center-4">
                   {nav.map((item) => (
                     <Link
                       key={item.href}
                       href={item.href}
-                      style={navStyle(item.href)}
+                      className="home-header-nav-link"
                       aria-current={isActive(item.href) ? "page" : undefined}
-                      onMouseEnter={() => {
-                        setHovered(item.href);
-                      }}
-                      onMouseLeave={() => {
-                        setHovered(null);
-                      }}
                     >
                       {item.label}
                     </Link>
@@ -209,14 +104,8 @@ export default function HomeHeader() {
               {showCTA && (
                 <Link
                   href={cta.href}
-                  style={ctaStyle}
+                  className="home-header-cta"
                   aria-current={isActive(cta.href) ? "page" : undefined}
-                  onMouseEnter={() => {
-                    setCtaHovered(true);
-                  }}
-                  onMouseLeave={() => {
-                    setCtaHovered(false);
-                  }}
                 >
                   {cta.label}
                   <span>→</span>
@@ -227,7 +116,7 @@ export default function HomeHeader() {
 
           {/* ================================
               MOBILE HAMBURGER
-          ================================ */}
+           ================================ */}
 
           {hasNavigation && narrow && (
             <button
@@ -236,77 +125,26 @@ export default function HomeHeader() {
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="gateway-mobile-menu"
-              style={{
-                width: "46px",
-                height: "46px",
-                borderRadius: "10px",
-                border: "1.5px solid #D5DDEC",
-                background: "transparent",
-                display: "flex",
-                flexDirection: "column",
-                gap: "5px",
-                alignItems: "center",
-                justifyContent: "center",
-                cursor: "pointer",
-                flexShrink: 0,
-              }}
+              className="ui-link-2"
             >
-              <span
-                style={{
-                  width: "20px",
-                  height: "2px",
-                  background: "#0B1220",
-                  borderRadius: "2px",
-                  transition: "transform .25s ease",
-                  transform: menuOpen
-                    ? "translateY(7px) rotate(45deg)"
-                    : "none",
-                }}
-              />
+              <span className="home-header-shape" data-open={menuOpen} />
 
-              <span
-                style={{
-                  width: "20px",
-                  height: "2px",
-                  background: "#0B1220",
-                  borderRadius: "2px",
-                  opacity: menuOpen ? 0 : 1,
-                  transition: "opacity .25s ease",
-                }}
-              />
+              <span className="ui-decoration-dark-20" data-open={menuOpen} />
 
-              <span
-                style={{
-                  width: menuOpen ? "20px" : "14px",
-                  height: "2px",
-                  background: "#0B1220",
-                  borderRadius: "2px",
-                  marginLeft: menuOpen ? "0" : "6px",
-                  transform: menuOpen
-                    ? "translateY(-7px) rotate(-45deg)"
-                    : "none",
-                  transition: "all .25s ease",
-                }}
-              />
+              <span className="ui-decoration-dark-14" data-open={menuOpen} />
             </button>
           )}
         </div>
 
         {/* ================================
             MOBILE NAVIGATION
-        ================================ */}
+         ================================ */}
 
         {hasNavigation && narrow && menuOpen && (
           <nav
             id="gateway-mobile-menu"
             aria-label="Mobile Navigation"
-            style={{
-              background: "#fff",
-              borderTop: "1px solid #E5E9F2",
-              padding: "12px 20px 22px",
-              display: "grid",
-              gap: "4px",
-            }}
+            className="home-header-mobile-navigation"
           >
             {showNavigation &&
               nav.map((item) => (
@@ -314,7 +152,7 @@ export default function HomeHeader() {
                   key={item.href}
                   href={item.href}
                   onClick={closeMenu}
-                  style={mobileNavStyle(item.href)}
+                  className="home-header-mobile-link"
                   aria-current={isActive(item.href) ? "page" : undefined}
                 >
                   {item.label}
@@ -327,13 +165,7 @@ export default function HomeHeader() {
               <Link
                 href={cta.href}
                 onClick={closeMenu}
-                style={{
-                  ...ctaStyle,
-                  marginTop: "14px",
-                  padding: "16px",
-                  textAlign: "center",
-                  boxShadow: "none",
-                }}
+                className="home-header-mobile-cta"
                 aria-current={isActive(cta.href) ? "page" : undefined}
               >
                 {cta.label} →
@@ -344,20 +176,13 @@ export default function HomeHeader() {
 
         {/* ================================
             BRAND COLOR STRIP
-        ================================ */}
+         ================================ */}
 
-        <div
-          aria-hidden="true"
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(4,1fr)",
-            height: "4px",
-          }}
-        >
-          <span style={{ background: "#0D5BD7" }} />
-          <span style={{ background: "#FF5A4D" }} />
-          <span style={{ background: "#FFC400" }} />
-          <span style={{ background: "#00BFA6" }} />
+        <div aria-hidden="true" className="ui-grid-6">
+          <span className="ui-detail-2" />
+          <span className="ui-detail-3" />
+          <span className="ui-detail-4" />
+          <span className="ui-detail-5" />
         </div>
       </header>
     </>

@@ -8,22 +8,8 @@ export const metadata = {
 export default function Page() {
   return (
     <main>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          width: "100%",
-          padding: "clamp(40px,6vw,64px) clamp(18px,4vw,32px) 0",
-        }}
-      >
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,480px),1fr))",
-            gap: "24px 56px",
-            alignItems: "end",
-          }}
-        >
+      <section className="ui-container-hero">
+        <div className="ui-grid-adaptive-3">
           <div>
             <nav aria-label="Breadcrumb" className="service-breadcrumb">
               <Link href="/creative">Creative Hub</Link>
@@ -41,359 +27,109 @@ export default function Page() {
             </h1>
           </div>
           <div>
-            <p
-              style={{
-                fontSize: "18px",
-                lineHeight: 1.6,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-18-2">
               {
                 "As organisations grow, their brand portfolios can become difficult for customers and teams to navigate. New products, acquisitions, sub-brands and legacy identities can create overlap or confusion. Brand architecture defines how the pieces relate, what each brand is responsible for and how the portfolio should be presented."
               }
             </p>
-            <div
-              style={{
-                display: "flex",
-                flexWrap: "wrap",
-                gap: "12px",
-                marginTop: "28px",
-              }}
-            >
-              <Link
-                style={{
-                  padding: "17px 24px",
-                  background: "#FFC400",
-                  color: "#0B1220",
-                  borderRadius: "6px",
-                  fontWeight: 600,
-                  fontSize: "16px",
-                  boxShadow: "0 8px 24px rgba(255,196,0,.3)",
-                }}
-                href={"/creative/contact"}
-              >
+            <div className="ui-row-wrap-12-2">
+              <Link className="ui-button-accent" href={"/creative/contact"}>
                 {"Talk to our team →"}
               </Link>
-              <Link
-                style={{
-                  padding: "17px 22px",
-                  border: "1.5px solid #C9C4B8",
-                  color: "#0A1626",
-                  borderRadius: "6px",
-                  fontWeight: 600,
-                  fontSize: "16px",
-                }}
-                href={"/creative/work"}
-              >
+              <Link className="ui-button-outline" href={"/creative/work"}>
                 {"See the work"}
               </Link>
             </div>
           </div>
         </div>
-        <div
-          style={{
-            position: "relative",
-            overflow: "hidden",
-            aspectRatio: "21/9",
-            marginTop: "clamp(36px,5vw,56px)",
-            borderRadius: "18px",
-            background: "#E8E5DD",
-            border: "1px solid #DDD9CF",
-          }}
-        >
+        <div className="ui-card-2">
           <img
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-              display: "block",
-            }}
+            className="ui-image-cover"
             src={"/assets/creative-services/bring-structure.jfif"}
             alt={"Team planning a brand portfolio structure with sticky notes"}
             loading={"eager"}
           />
         </div>
       </section>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          width: "100%",
-          padding: "clamp(48px,6vw,80px) clamp(18px,4vw,32px) 0",
-          display: "grid",
-          gap: "clamp(40px,5vw,64px)",
-        }}
-      >
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#0D5BD7",
-              }}
-            >
-              {"01"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+      <section className="ui-container-48">
+        <div className="ui-row-center-2">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-blue">{"01"}</div>
+            <h2 className="ui-section-title-9">
               {"Map the current portfolio"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "We review existing brands, products, audiences, market roles and the relationships between them."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/choose-structure.jfif"}
               alt={"Reviewing charts and data to map a brand portfolio"}
               loading={"lazy"}
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row-reverse",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#FF5A4D",
-              }}
-            >
-              {"02"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-3">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-coral">{"02"}</div>
+            <h2 className="ui-section-title-9">
               {"Choose a structure that fits"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "The strategic direction may involve a masterbrand, endorsed brands, a house of brands or a hybrid model. The right approach depends on recognition, audience expectations, business strategy and operational realities."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/clarify-naming.jfif"}
               alt={"Planning wall with notes arranging brand structure options"}
               loading={"lazy"}
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#B88A00",
-              }}
-            >
-              {"03"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-2">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-2">{"03"}</div>
+            <h2 className="ui-section-title-9">
               {"Clarify naming and hierarchy"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "We define how parent brands, divisions, product names and sub-brands should relate, helping customers understand the offer and teams make consistent decisions."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/map-the-current.jfif"}
               alt={"Workshop defining brand naming and hierarchy"}
               loading={"lazy"}
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row-reverse",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#00BFA6",
-              }}
-            >
-              {"04"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-3">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-teal">{"04"}</div>
+            <h2 className="ui-section-title-9">
               {"Create a practical roadmap"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "The work can include architecture principles, naming recommendations, portfolio maps, transition priorities and guidance for future launches or acquisitions."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/create-practical.jfif"}
               alt={"Presenting a brand roadmap to a team"}
               loading={"lazy"}

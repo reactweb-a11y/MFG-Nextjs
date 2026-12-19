@@ -1,4 +1,7 @@
 import "./globals.css";
+import "./styles/layout.css";
+import "./styles/components.css";
+import "./styles/sections.css";
 
 export const metadata = {
   title: {

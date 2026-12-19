@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-
 const services = [
   {
     t: "Web Development",
@@ -9,9 +8,7 @@ const services = [
     stack: "React · Next.js · Drupal",
     cat: "Build",
     go: "/it-solutions/services/web-development",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#E3ECFF",
+    tagBg: "light-blue",
   },
   {
     t: "Mobile App Development",
@@ -19,9 +16,7 @@ const services = [
     stack: "Swift · Kotlin · Flutter",
     cat: "Build",
     go: "/it-solutions/services/mobile-app-development",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#E3ECFF",
+    tagBg: "light-blue",
   },
   {
     t: "CRM Development",
@@ -29,9 +24,7 @@ const services = [
     stack: "Salesforce · Dynamics",
     cat: "Build",
     go: "/it-solutions/services/crm-development",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#E3ECFF",
+    tagBg: "light-blue",
   },
   {
     t: "SaaS Development",
@@ -39,9 +32,7 @@ const services = [
     stack: "Node · Go · Postgres",
     cat: "Build",
     go: "/it-solutions/services/saas-development",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#E3ECFF",
+    tagBg: "light-blue",
   },
   {
     t: "Cloud Computing",
@@ -49,9 +40,7 @@ const services = [
     stack: "AWS · Azure · GCP",
     cat: "Cloud & Security",
     go: "/it-solutions/services/cloud-computing",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#D9F6F1",
+    tagBg: "light-teal",
   },
   {
     t: "Cyber Security",
@@ -59,9 +48,7 @@ const services = [
     stack: "NIST · Zero Trust · SIEM",
     cat: "Cloud & Security",
     go: "/it-solutions/services/cyber-security",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#D9F6F1",
+    tagBg: "light-teal",
   },
   {
     t: "Database Management & Mining",
@@ -69,9 +56,7 @@ const services = [
     stack: "Snowflake · SQL · Python",
     cat: "Data & Ops",
     go: "/it-solutions/services/database-management-mining",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#FFE6E3",
+    tagBg: "light-coral",
   },
   {
     t: "Managed Services",
@@ -79,56 +64,20 @@ const services = [
     stack: "ITIL · SLAs · NOC",
     cat: "Data & Ops",
     go: "/it-solutions/services/managed-services",
-    c1: "#FF5A4D",
-    c2: "#FFC400",
-    tagBg: "#FFE6E3",
+    tagBg: "light-coral",
   },
 ];
-
 export default function Page() {
   return (
     <>
-      <section
-        id="services"
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          padding: "clamp(56px,9vw,110px) clamp(18px,4vw,32px) 90px",
-          width: "100%",
-        }}
-      >
+      <section id="services" className="ui-container-56-3">
         {/* Section Heading */}
 
-        <div
-          style={{
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "end",
-            gap: "24px 48px",
-            flexWrap: "wrap",
-            marginBottom: "40px",
-          }}
-        >
+        <div className="ui-row-between-2">
           <div>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#0D5BD7",
-              }}
-            >
-              01 — SERVICES
-            </div>
+            <div className="ui-eyebrow-blue">01 — SERVICES</div>
 
-            <h2
-              style={{
-                font: "800 clamp(34px,3.8vw,54px)/1.05 'Outfit'",
-                letterSpacing: "-.035em",
-                margin: "14px 0 0",
-                maxWidth: "680px",
-                textWrap: "balance",
-              }}
-            >
+            <h2 className="ui-section-title-12">
               Eight services. One team that owns the outcome.
             </h2>
           </div>
@@ -136,174 +85,45 @@ export default function Page() {
 
         {/* Service Cards */}
 
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fill,minmax(min(100%,290px),1fr))",
-            gap: "18px",
-          }}
-        >
+        <div className="ui-grid-18">
           {services.map((s) => (
             <Link
               key={s.go}
               href={s.go}
-              style={{
-                background: "#fff",
-                border: "1px solid #E1E7F3",
-                borderRadius: "14px",
-                padding: "26px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "16px",
-                minHeight: "290px",
-                color: "#0B1220",
-                textDecoration: "none",
-                cursor: "pointer",
-                transition: "transform .25s,box-shadow .25s,border-color .25s",
-                animation: "itIn .35s ease both",
-              }}
-              onMouseEnter={(e) => {
-                Object.assign(e.currentTarget.style, {
-                  transform: "translateY(-5px)",
-                  boxShadow: "0 24px 50px rgba(13,91,215,.14)",
-                  borderColor: "#C9D7F5",
-                  color: "#0B1220",
-                });
-              }}
-              onMouseLeave={(e) => {
-                Object.assign(e.currentTarget.style, {
-                  transform: "translateY(0)",
-                  boxShadow: "none",
-                  borderColor: "#E1E7F3",
-                  color: "#0B1220",
-                });
-              }}
+              className="ui-button-light-interactive-4"
             >
               {/* Card Icon and Category */}
 
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "flex-start",
-                }}
-              >
-                <span
-                  style={{
-                    position: "relative",
-                    width: "52px",
-                    height: "52px",
-                  }}
-                >
-                  <span
-                    style={{
-                      position: "absolute",
-                      left: "0",
-                      top: "6px",
-                      width: "36px",
-                      height: "42px",
-                      borderRadius: "10px 10px 10px 3px",
-                      background: s.c1,
-                    }}
-                  />
+              <div className="ui-row-between-3">
+                <span className="ui-decoration-52">
+                  <span className="ui-decoration-coral-36" />
 
-                  <span
-                    style={{
-                      position: "absolute",
-                      left: "14px",
-                      top: "0",
-                      width: "38px",
-                      height: "36px",
-                      borderRadius: "10px",
-                      background: s.c2,
-                      opacity: ".9",
-                    }}
-                  />
+                  <span className="ui-decoration-yellow-38" />
                 </span>
 
-                <span
-                  style={{
-                    font: "500 11px 'IBM Plex Mono'",
-                    padding: "5px 9px",
-                    borderRadius: "6px",
-                    background: s.tagBg,
-                    color: "#0B1220",
-                  }}
-                >
+                <span className="ui-eyebrow-dark" data-tone={s.tagBg}>
                   {s.cat}
                 </span>
               </div>
 
               {/* Service Title */}
 
-              <div
-                style={{
-                  font: "700 23px/1.15 'Outfit'",
-                  letterSpacing: "-.02em",
-                }}
-              >
-                {s.t}
-              </div>
+              <div className="ui-eyebrow-4">{s.t}</div>
 
               {/* Service Description */}
 
-              <div
-                style={{
-                  fontSize: "15.5px",
-                  lineHeight: "1.55",
-                  color: "#4A5565",
-                  flex: "1",
-                }}
-              >
-                {s.d}
-              </div>
+              <div className="ui-body-copy-muted-15-5-3">{s.d}</div>
 
               {/* Technology Stack */}
 
-              <div
-                style={{
-                  font: "500 12px 'IBM Plex Mono'",
-                  color: "#5B6675",
-                  paddingTop: "14px",
-                  borderTop: "1px solid #EDF1F7",
-                }}
-              >
-                {s.stack}
-              </div>
+              <div className="ui-body-copy-muted-2">{s.stack}</div>
 
               {/* Navigation CTA */}
 
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  gap: "12px",
-                }}
-              >
-                <span
-                  style={{
-                    font: "600 14px 'Outfit'",
-                    color: "#0D5BD7",
-                  }}
-                >
-                  Learn more
-                </span>
+              <div className="ui-row-between-12">
+                <span className="ui-label-blue-2">Learn more</span>
 
-                <span
-                  aria-hidden="true"
-                  style={{
-                    width: "32px",
-                    height: "32px",
-                    borderRadius: "50%",
-                    background: "#EEF3FF",
-                    color: "#0D5BD7",
-                    display: "grid",
-                    placeItems: "center",
-                    fontWeight: "700",
-                  }}
-                >
+                <span aria-hidden="true" className="ui-label-blue-3">
                   →
                 </span>
               </div>

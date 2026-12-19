@@ -8,22 +8,8 @@ export const metadata = {
 export default function Page() {
   return (
     <main>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          width: "100%",
-          padding: "clamp(40px,6vw,64px) clamp(18px,4vw,32px) 0",
-        }}
-      >
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,480px),1fr))",
-            gap: "24px 56px",
-            alignItems: "end",
-          }}
-        >
+      <section className="ui-container-hero">
+        <div className="ui-grid-adaptive-3">
           <div>
             <nav aria-label="Breadcrumb" className="service-breadcrumb">
               <Link href="/creative">Creative Hub</Link>
@@ -41,78 +27,24 @@ export default function Page() {
             </h1>
           </div>
           <div>
-            <p
-              style={{
-                fontSize: "18px",
-                lineHeight: 1.6,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-18-2">
               {
                 "Print and outdoor advertising compete with movement, distance, time and distraction. The message has to be understood quickly and remembered. We develop print and out-of-home creative around the audience, placement, viewing conditions and campaign objective, keeping the idea clear and the brand recognisable."
               }
             </p>
-            <div
-              style={{
-                display: "flex",
-                flexWrap: "wrap",
-                gap: "12px",
-                marginTop: "28px",
-              }}
-            >
-              <Link
-                style={{
-                  padding: "17px 24px",
-                  background: "#FFC400",
-                  color: "#0B1220",
-                  borderRadius: "6px",
-                  fontWeight: 600,
-                  fontSize: "16px",
-                  boxShadow: "0 8px 24px rgba(255,196,0,.3)",
-                }}
-                href={"/creative/contact"}
-              >
+            <div className="ui-row-wrap-12-2">
+              <Link className="ui-button-accent" href={"/creative/contact"}>
                 {"Talk to our team →"}
               </Link>
-              <Link
-                style={{
-                  padding: "17px 22px",
-                  border: "1.5px solid #C9C4B8",
-                  color: "#0A1626",
-                  borderRadius: "6px",
-                  fontWeight: 600,
-                  fontSize: "16px",
-                }}
-                href={"/creative/work"}
-              >
+              <Link className="ui-button-outline" href={"/creative/work"}>
                 {"See the work"}
               </Link>
             </div>
           </div>
         </div>
-        <div
-          style={{
-            position: "relative",
-            overflow: "hidden",
-            aspectRatio: "21/9",
-            marginTop: "clamp(36px,5vw,56px)",
-            borderRadius: "18px",
-            background: "#E8E5DD",
-            border: "1px solid #DDD9CF",
-          }}
-        >
+        <div className="ui-card-2">
           <img
-            style={{
-              position: "absolute",
-              inset: 0,
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-              objectPosition: "center 40%",
-              display: "block",
-            }}
+            className="ui-image-cover-3"
             src={"/assets/creative-services/hoarding.jpg"}
             alt={
               "Large blank outdoor billboard ready for an advertising campaign"
@@ -120,78 +52,22 @@ export default function Page() {
           />
         </div>
       </section>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          width: "100%",
-          padding: "clamp(48px,6vw,80px) clamp(18px,4vw,32px) 0",
-          display: "grid",
-          gap: "clamp(40px,5vw,64px)",
-        }}
-      >
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#0D5BD7",
-              }}
-            >
-              {"01"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+      <section className="ui-container-48">
+        <div className="ui-row-center-2">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-blue">{"01"}</div>
+            <h2 className="ui-section-title-9">
               {"Design for the viewing context"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "A newspaper ad, roadside billboard, transit placement and in-store display each demand a different communication hierarchy. We consider format, viewing distance, dwell time and surrounding visual noise."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/hoarding-2.png"}
               alt={
                 "Newspaper lying on a white table, representing print advertising placements"
@@ -200,68 +76,21 @@ export default function Page() {
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row-reverse",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#FF5A4D",
-              }}
-            >
-              {"02"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-3">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-coral">{"02"}</div>
+            <h2 className="ui-section-title-9">
               {"One campaign idea, adapted intelligently"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "We develop the core message and visual direction, then adapt it to approved sizes and placements while protecting consistency. "
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/hoarding-3.jpg"}
               alt={
                 "Branded print materials showing one design adapted across several formats"
@@ -270,136 +99,42 @@ export default function Page() {
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#B88A00",
-              }}
-            >
-              {"03"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-2">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-2">{"03"}</div>
+            <h2 className="ui-section-title-9">
               {" Production-aware artwork"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "We consider dimensions, bleed, resolution, colour requirements, material and vendor specifications as part of final artwork preparation."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/hoarding-4.jpg"}
               alt={"Pantone colour wheel used to specify print colours"}
               loading={"lazy"}
             />
           </div>
         </div>
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "28px 56px",
-            alignItems: "center",
-            flexDirection: "row-reverse",
-          }}
-        >
-          <div style={{ flex: "1 1 380px", minWidth: 0 }}>
-            <div
-              style={{
-                font: "500 12.5px 'IBM Plex Mono'",
-                letterSpacing: ".08em",
-                color: "#00BFA6",
-              }}
-            >
-              {"04"}
-            </div>
-            <h2
-              style={{
-                font: "800 clamp(28px,3vw,42px)/1.1 'Outfit'",
-                letterSpacing: "-.03em",
-                margin: "12px 0 16px",
-              }}
-            >
+        <div className="ui-row-center-3">
+          <div className="ui-block-5">
+            <div className="ui-eyebrow-teal">{"04"}</div>
+            <h2 className="ui-section-title-9">
               {"Connected to the wider campaign"}
             </h2>
-            <p
-              style={{
-                fontSize: "17px",
-                lineHeight: 1.65,
-                color: "#4A5565",
-                margin: 0,
-                maxWidth: "560px",
-              }}
-            >
+            <p className="ui-body-copy-muted-17">
               {
                 "Print and outdoor can reinforce digital campaigns, product launches, retail activity and local awareness when the message and timing are aligned."
               }
             </p>
           </div>
-          <div
-            style={{
-              position: "relative",
-              overflow: "hidden",
-              flex: "1 1 380px",
-              aspectRatio: "4/3",
-              borderRadius: "14px",
-              background: "#E8E5DD",
-              border: "1px solid #DDD9CF",
-            }}
-          >
+          <div className="ui-card-3">
             <img
-              style={{
-                position: "absolute",
-                inset: 0,
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                display: "block",
-              }}
+              className="ui-image-cover"
               src={"/assets/creative-services/arjit.jpg"}
               alt={
                 "Two colleagues planning how print and digital campaign activity connect"
@@ -409,218 +144,78 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section
-        style={{
-          maxWidth: "1320px",
-          margin: "0 auto",
-          width: "100%",
-          padding: "clamp(64px,8vw,104px) clamp(18px,4vw,32px) 0",
-        }}
-      >
-        <div
-          style={{
-            font: "500 12.5px 'IBM Plex Mono'",
-            letterSpacing: ".08em",
-            color: "#00BFA6",
-          }}
-        >
-          {"DELIVERABLES"}
-        </div>
-        <h2
-          style={{
-            font: "800 clamp(32px,3.6vw,52px)/1.05 'Outfit'",
-            letterSpacing: "-.035em",
-            margin: "14px 0 14px",
-            maxWidth: "720px",
-            textWrap: "balance",
-          }}
-        >
+      <section className="ui-container-section">
+        <div className="ui-eyebrow-teal">{"DELIVERABLES"}</div>
+        <h2 className="creative-print-advertising-section-title-2">
           {" Production-ready deliverables."}
         </h2>
-        <p
-          style={{
-            fontSize: "17px",
-            lineHeight: 1.65,
-            color: "#4A5565",
-            margin: 0,
-            maxWidth: "620px",
-          }}
-        >
+        <p className="creative-print-advertising-paragraph-3">
           {
             "Every file leaves our studio checked, labelled and ready for your printer, media owner or installation vendor."
           }
         </p>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,360px),1fr))",
-            gap: "16px",
-            marginTop: "36px",
-          }}
-        >
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#0D5BD7",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"01"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+        <div className="creative-print-advertising-grid-2">
+          <div className="creative-print-advertising-card-3">
+            <div className="ui-eyebrow-blue-5">{"01"}</div>
+            <div className="creative-print-advertising-text">
               {"Print-ready artwork"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "Press-ready PDFs with correct bleed, crop marks, CMYK or Pantone colour and embedded fonts."
               }
             </div>
           </div>
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#FF5A4D",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"02"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+          <div className="creative-print-advertising-card-3">
+            <div className="creative-print-advertising-eyebrow-6">{"02"}</div>
+            <div className="creative-print-advertising-text">
               {"Outdoor & large-format files"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "Billboard, transit and hoarding artwork scaled to vendor dimensions with the right resolution for viewing distance."
               }
             </div>
           </div>
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#B88A00",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"03"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+          <div className="creative-print-advertising-card-3">
+            <div className="creative-print-advertising-eyebrow-7">{"03"}</div>
+            <div className="creative-print-advertising-text">
               {"Multi-size adaptations"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "One approved concept resized across every agreed placement, from press ads to in-store displays."
               }
             </div>
           </div>
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#00BFA6",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"04"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+          <div className="creative-print-advertising-card-3">
+            <div className="creative-print-advertising-eyebrow-8">{"04"}</div>
+            <div className="creative-print-advertising-text">
               {"Point-of-sale materials"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "Standees, shelf talkers, posters and counter displays prepared to retailer and material specifications."
               }
             </div>
           </div>
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#0D5BD7",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"05"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+          <div className="creative-print-advertising-card-3">
+            <div className="ui-eyebrow-blue-5">{"05"}</div>
+            <div className="creative-print-advertising-text">
               {"Specification sheet"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "A clear spec for every file: sizes, colour values, materials, finishes and quantities, so nothing is guessed."
               }
             </div>
           </div>
-          <div
-            style={{
-              background: "#fff",
-              border: "1px solid #E1DDD3",
-              borderRadius: "14px",
-              padding: "26px",
-            }}
-          >
-            <div
-              style={{
-                font: "500 12px 'IBM Plex Mono'",
-                color: "#FF5A4D",
-                letterSpacing: ".08em",
-              }}
-            >
-              {"06"}
-            </div>
-            <div style={{ font: "700 21px 'Outfit'", margin: "10px 0 8px" }}>
+          <div className="creative-print-advertising-card-3">
+            <div className="creative-print-advertising-eyebrow-6">{"06"}</div>
+            <div className="creative-print-advertising-text">
               {"Source files & vendor handoff"}
             </div>
-            <div
-              style={{ fontSize: "15.5px", lineHeight: 1.6, color: "#4A5565" }}
-            >
+            <div className="ui-body-copy-muted-15-5-2">
               {
                 "Organised, editable source files and a vendor pack, with proofing support where scoped."
               }

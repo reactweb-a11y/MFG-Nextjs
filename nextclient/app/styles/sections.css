@@ -1,0 +1,3583 @@
+/* Shared section styles */
+
+.ui-section-dark {
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+}
+
+.ui-section-white {
+  background: var(--mfg-white);
+  border-bottom: 1px solid #e4e1d9;
+}
+
+.ui-section-2 {
+  padding: 0 clamp(18px, 4vw, 32px) clamp(56px, 9vw, 100px);
+}
+
+.ui-section-divider {
+  border-bottom: 1px solid #e4e1d9;
+}
+
+.ui-section {
+  padding: 0 clamp(18px, 4vw, 32px) clamp(56px, 8vw, 100px);
+}
+
+.ui-section-dark-2 {
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-section-3 {
+  padding: 0 clamp(18px, 4vw, 32px);
+}
+
+.ui-section-white-2 {
+  position: relative;
+  overflow: hidden;
+  background: var(--mfg-white);
+  border-bottom: 1px solid #e5e9f2;
+}
+
+/* Shared decoration styles */
+
+.ui-decoration-360 {
+  position: absolute;
+  right: -80px;
+  top: -80px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.ui-decoration-yellow {
+  position: absolute;
+  right: 30px;
+  bottom: -60px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: var(--mfg-accent);
+}
+
+.ui-decoration-blue {
+  position: absolute;
+  right: 150px;
+  bottom: -90px;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--mfg-primary);
+}
+
+.ui-decoration-teal {
+  position: absolute;
+  right: 250px;
+  top: -50px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+}
+
+.ui-decoration-5 {
+  position: absolute;
+  overflow: hidden;
+  inset: 0;
+  border-radius: 18px;
+  background: #e8e5dd;
+}
+
+.ui-decoration {
+  position: absolute;
+  right: -80px;
+  top: -80px;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ui-decoration-6 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 75% 40%, #000 15%, transparent 70%);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 75% 40%,
+    #000 15%,
+    transparent 70%
+  );
+}
+
+.ui-decoration-dark-66 {
+  position: absolute;
+  left: 0%;
+  top: 0%;
+  width: 66%;
+  height: 38%;
+  border-radius: 18px;
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.ui-decoration-blue-66 {
+  position: absolute;
+  left: 9%;
+  top: 17%;
+  width: 66%;
+  height: 38%;
+  border-radius: 18px;
+  background: var(--mfg-primary);
+  color: var(--mfg-white);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.ui-decoration-coral-66 {
+  position: absolute;
+  left: 18%;
+  top: 34%;
+  width: 66%;
+  height: 38%;
+  border-radius: 18px;
+  background: var(--mfg-secondary);
+  color: var(--mfg-white);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.ui-decoration-yellow-66 {
+  position: absolute;
+  left: 27%;
+  top: 51%;
+  width: 66%;
+  height: 38%;
+  border-radius: 18px;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.ui-decoration-7 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.ui-decoration-8 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 5px;
+}
+
+.ui-decoration-70 {
+  height: 10px;
+  margin-top: 4px;
+  width: 70%;
+  border-radius: 4px;
+  background: var(--mfg-border);
+}
+
+.ui-decoration-50 {
+  height: 10px;
+  margin-top: 4px;
+  width: 50%;
+  border-radius: 4px;
+  background: var(--mfg-border);
+}
+
+.ui-decoration-80 {
+  height: 10px;
+  margin-top: 4px;
+  width: 80%;
+  border-radius: 4px;
+  background: var(--mfg-border);
+}
+
+.ui-decoration-40 {
+  height: 10px;
+  margin-top: 4px;
+  width: 40%;
+  border-radius: 4px;
+  background: var(--mfg-border);
+}
+
+.ui-decoration-52 {
+  position: relative;
+  width: 52px;
+  height: 52px;
+}
+
+.ui-decoration-coral-36 {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 36px;
+  height: 42px;
+  border-radius: 10px 10px 10px 3px;
+  background: var(--mfg-secondary);
+}
+
+.ui-decoration-yellow-38 {
+  position: absolute;
+  left: 14px;
+  top: 0;
+  width: 38px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--mfg-accent);
+  opacity: 0.9;
+}
+
+.ui-decoration-dark-44 {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--mfg-dark);
+  color: var(--mfg-white);
+  box-shadow: inset 0 -4px 0 var(--mfg-tone, var(--mfg-primary));
+  display: grid;
+  place-items: center;
+  font: 700 16px "IBM Plex Mono";
+}
+
+.ui-decoration-2 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#e3e8f2 1px, transparent 1px),
+    linear-gradient(90deg, #e3e8f2 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 85% 20%, #000 10%, transparent 60%);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 85% 20%,
+    #000 10%,
+    transparent 60%
+  );
+}
+
+.ui-decoration-56 {
+  position: relative;
+  width: 56px;
+  height: 56px;
+}
+
+.ui-decoration-coral {
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 38px;
+  height: 44px;
+  border-radius: 11px 11px 11px 3px;
+  background: var(--mfg-secondary);
+}
+
+.ui-decoration-yellow-40 {
+  position: absolute;
+  left: 16px;
+  top: 0;
+  width: 40px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--mfg-accent);
+  opacity: 0.92;
+}
+
+.ui-decoration-3 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.ui-decoration-dark {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--mfg-dark);
+  box-shadow: inset 0 -4px 0 var(--mfg-tone, var(--mfg-primary));
+  display: grid;
+  place-items: center;
+  font:
+    600 14px "IBM Plex Mono",
+    monospace;
+}
+
+.ui-decoration-4 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 4px;
+}
+
+.ui-decoration-dark-20 {
+  width: 20px;
+  height: 2px;
+  background: var(--mfg-dark);
+  border-radius: 2px;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.ui-decoration-dark-20[data-open="true"] {
+  opacity: 0;
+}
+
+.ui-decoration-dark-14 {
+  width: 14px;
+  height: 2px;
+  background: var(--mfg-dark);
+  border-radius: 2px;
+  margin-left: 6px;
+  transform: none;
+  transition: all 0.25s ease;
+}
+
+.ui-decoration-dark-14[data-open="true"] {
+  width: 20px;
+  margin-left: 0;
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Scoped design rules and interaction overrides */
+
+:where(.gateway) a {
+  color: var(--mfg-primary);
+  text-decoration: none;
+}
+:where(.gateway) a:where(:hover) {
+  color: var(--mfg-dark);
+}
+.gateway * {
+  box-sizing: border-box;
+}
+
+.gateway .g017:hover {
+  flex-grow: calc(var(--gc, 1) * var(--hv, 1.45)) !important;
+  background: #fff1e4 !important;
+  color: var(--mfg-dark) !important;
+}
+.gateway .g044:hover {
+  transform: translate(-50%, -50%) scale(1.08) !important;
+}
+.gateway .g049:hover {
+  color: var(--mfg-dark) !important;
+}
+.gateway .g053:hover {
+  flex-grow: calc(var(--gi, 1) * var(--hv, 1.45)) !important;
+  background: #0a1a33 !important;
+  color: var(--mfg-white) !important;
+}
+.gateway.creative-led {
+  --gc: 1.4;
+}
+.gateway.it-led {
+  --gi: 1.4;
+  --oi: -1;
+}
+.gateway.energetic {
+  --sp: 0.55;
+}
+.gateway.still {
+  --play: paused;
+}
+.gateway.stacked {
+  --basis: 100%;
+  --mh: min(540px, 80vh);
+  --hv: 1;
+}
+.gateway .orbit-mobile {
+  display: none !important;
+}
+.gateway.stacked .orbit-desktop {
+  display: none !important;
+}
+.gateway.stacked .orbit-mobile {
+  display: flex !important;
+}
+.gateway .brand-fallback {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: var(--mfg-primary);
+  color: white;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.gateway a:focus-visible {
+  outline: 3px solid var(--mfg-teal);
+  outline-offset: -4px;
+}
+body:has(.industry-content) {
+  margin: 0;
+}
+.industry-content,
+.industry-content * {
+  box-sizing: border-box;
+}
+:where(.industry-content) a {
+  color: var(--mfg-primary);
+  text-decoration: none;
+  cursor: pointer;
+}
+:where(.industry-content) a:where(:hover) {
+  color: var(--mfg-navy);
+}
+.industry-content details summary {
+  list-style: none;
+  cursor: pointer;
+}
+.industry-content input::placeholder,
+.industry-content textarea::placeholder {
+  color: #8a93a0;
+}
+.industry-content .hover-dark:hover {
+  color: var(--mfg-navy) !important;
+}
+.industry-content .hover-dark-button:hover {
+  background: var(--mfg-dark) !important;
+  color: var(--mfg-white) !important;
+}
+.industry-content details summary::-webkit-details-marker {
+  display: none;
+}
+.industry-content .hover-yellow-button:hover {
+  background: #f0b400 !important;
+  color: var(--mfg-dark) !important;
+}
+.industry-content .hover-outline-button:hover {
+  border-color: var(--mfg-navy) !important;
+  color: var(--mfg-navy) !important;
+}
+/* Gateway — specialized section and decorative styles */
+
+.gateway {
+  --sp: 1;
+  --play: running;
+  --gc: 1;
+  --gi: 1;
+  --oi: 0;
+  --basis: min(100%, 480px);
+  --mh: min(620px, 92vh);
+  --hv: 1.45;
+  font-family: "Outfit", system-ui, sans-serif;
+}
+
+.gateway-stack {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--mfg-dark);
+}
+
+.gateway-main {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: calc(100vh - 96px);
+}
+
+.gateway-action-link {
+  flex: var(--gc, 1) 1 var(--basis, min(100%, 480px));
+  min-height: var(--mh, min(620px, 92vh));
+  position: relative;
+  overflow: hidden;
+  background: #fbf7f0;
+  color: var(--mfg-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 5vw, 56px) clamp(22px, 5vw, 56px) clamp(28px, 5vw, 52px);
+  transition:
+    flex-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.4s;
+}
+
+.gateway-decoration {
+  position: absolute;
+  right: -40px;
+  top: 70px;
+  width: min(440px, 64vw);
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.gateway-decoration-2 {
+  position: absolute;
+  left: 6.8%;
+  top: 9.1%;
+  width: 56.8%;
+  height: 65.9%;
+  border-radius: 28px 28px 28px 8px;
+  background: var(--mfg-primary);
+  opacity: 0.92;
+  animation: gwFloatA calc(9s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-3 {
+  position: absolute;
+  left: 120px;
+  top: 0;
+  width: 260px;
+  height: 240px;
+  border-radius: 28px;
+  background: var(--mfg-accent);
+  opacity: 0.95;
+  animation: gwFloatB calc(11s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-4 {
+  position: absolute;
+  left: 20.5%;
+  top: 27.3%;
+  width: 52.3%;
+  height: 61.4%;
+  border-radius: 30px 30px 30px 10px;
+  background: var(--mfg-secondary);
+  opacity: 0.95;
+  animation: gwFloatC calc(8s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-5 {
+  position: absolute;
+  left: 38.6%;
+  top: 43.2%;
+  width: 20.5%;
+  height: 45.5%;
+  border-radius: 24px 24px 0 0;
+  background: #fbf7f0;
+  animation: gwFloatC calc(8s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: var(--mfg-text-light);
+  animation: gwIn 0.7s ease both;
+}
+
+.gateway-shape {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--mfg-secondary);
+}
+
+.gateway-block {
+  position: relative;
+  max-width: 560px;
+  animation: gwIn 0.8s 0.1s ease both;
+}
+
+.gateway-page-title {
+  font: 800 clamp(52px, 6.4vw, 104px)/0.95 "Outfit";
+  letter-spacing: -0.04em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.gateway-paragraph {
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--mfg-text-muted);
+  margin: 22px 0 0;
+  max-width: 440px;
+}
+
+.gateway-row-2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.gateway-label {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--mfg-white);
+  border: 1px solid #eadfd0;
+  font: 500 14px "Outfit";
+}
+
+.gateway-stack-2 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  animation: gwIn 0.8s 0.2s ease both;
+}
+
+.gateway-card {
+  position: relative;
+  z-index: 1;
+  background: var(--mfg-white);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(11, 18, 32, 0.08);
+  overflow: hidden;
+  border: 1.5px solid #eadfd0;
+  padding: 14px 0;
+}
+
+.gateway-row-3 {
+  display: flex;
+  width: max-content;
+  font: 800 clamp(22px, 2.4vw, 30px)/1 "Outfit";
+  letter-spacing: -0.02em;
+  color: var(--mfg-dark);
+  animation: gwMarq calc(18s * var(--sp, 1)) linear infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-detail {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding-right: 22px;
+  white-space: nowrap;
+}
+
+.gateway-shape-2 {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--mfg-accent);
+  transform: rotate(45deg);
+}
+
+.gateway-shape-3 {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--mfg-teal);
+  transform: rotate(45deg);
+}
+
+.gateway-row-4 {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.gateway-label-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 10px 10px 28px;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  border-radius: 999px;
+  font: 600 18px "Outfit";
+  box-shadow: 0 18px 40px rgba(255, 196, 0, 0.45);
+}
+
+.gateway-shape-4 {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--mfg-dark);
+  color: var(--mfg-accent);
+  display: grid;
+  place-items: center;
+}
+
+.gateway-decoration-6 {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--mfg-accent);
+  animation: gwPulse calc(1.8s * var(--sp, 1)) ease-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-label-3 {
+  font-size: 22px;
+  animation: gwNudge calc(1.4s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-orbit-desktop {
+  flex: 0 0 0;
+  position: relative;
+  z-index: 5;
+}
+
+.gateway-link {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 138px;
+  height: 138px;
+  border-radius: 50%;
+  background: var(--mfg-white);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 18px 40px rgba(11, 18, 32, 0.25);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.gateway-svg {
+  position: absolute;
+  inset: 6px;
+  animation: gwOrbit calc(18s * var(--sp, 1)) linear infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-text {
+  font: 600 8.6px "IBM Plex Mono";
+  letter-spacing: 2.1px;
+  fill: var(--mfg-dark);
+}
+
+.gateway-shape-5 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--mfg-dark);
+  color: var(--mfg-teal);
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.gateway-label-4 {
+  font-size: 16px;
+  margin-left: 2px;
+}
+
+.gateway-mind-frame-studios-link {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--mfg-white);
+  color: var(--mfg-dark);
+  font: 600 15px "Outfit";
+}
+
+.gateway-shape-6 {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--mfg-dark);
+  color: var(--mfg-teal);
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+}
+
+.gateway-label-5 {
+  font-size: 12px;
+  margin-left: 2px;
+}
+
+.gateway-label-6 {
+  color: #8a93a0;
+  font-weight: 400;
+}
+
+.gateway-action-link-2 {
+  flex: var(--gi, 1) 1 var(--basis, min(100%, 480px));
+  min-height: var(--mh, min(620px, 92vh));
+  order: var(--oi, 0);
+  position: relative;
+  overflow: hidden;
+  background: var(--mfg-dark);
+  color: var(--mfg-white);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(28px, 5vw, 56px) clamp(22px, 5vw, 56px) clamp(28px, 5vw, 52px);
+  transition:
+    flex-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.4s;
+}
+
+.gateway-decoration-7 {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 75% 40%, #000 15%, transparent 70%);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 75% 40%,
+    #000 15%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.gateway-decoration-8 {
+  position: absolute;
+  right: -20px;
+  top: 70px;
+  width: min(440px, 64vw);
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.gateway-decoration-9 {
+  position: absolute;
+  left: 9.1%;
+  top: 9.1%;
+  width: 56.8%;
+  height: 65.9%;
+  border-radius: 28px 28px 28px 8px;
+  border: 3px solid var(--mfg-primary);
+  background: rgba(13, 91, 215, 0.12);
+  animation: gwFloatA calc(10s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-10 {
+  position: absolute;
+  left: 29.5%;
+  top: 2.3%;
+  width: 56.8%;
+  height: 54.5%;
+  border-radius: 28px;
+  border: 3px solid var(--mfg-teal);
+  background: rgba(0, 191, 166, 0.08);
+  animation: gwFloatB calc(12s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-11 {
+  position: absolute;
+  left: 22.7%;
+  top: 29.5%;
+  width: 52.3%;
+  height: 59.1%;
+  border-radius: 30px 30px 30px 10px;
+  border: 3px solid rgba(255, 255, 255, 0.7);
+  animation: gwFloatC calc(9s * var(--sp, 1)) ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-12 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--mfg-teal), transparent);
+  box-shadow: 0 0 18px var(--mfg-teal);
+  animation: gwScan calc(3.2s * var(--sp, 1)) ease-in-out infinite alternate;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-decoration-13 {
+  position: absolute;
+  left: 34%;
+  top: 57%;
+  font: 500 12px/1.7 "IBM Plex Mono";
+  color: var(--mfg-teal);
+}
+
+.gateway-detail-2 {
+  animation: gwBlink calc(1s * var(--sp, 1)) steps(1) infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-row-5 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.65);
+  animation: gwIn 0.7s 0.15s ease both;
+}
+
+.gateway-shape-7 {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+  box-shadow: 0 0 10px var(--mfg-teal);
+}
+
+.gateway-block-2 {
+  position: relative;
+  max-width: 560px;
+  animation: gwIn 0.8s 0.25s ease both;
+}
+
+.gateway-paragraph-2 {
+  font-size: 19px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 22px 0 0;
+  max-width: 440px;
+}
+
+.gateway-label-7 {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  font: 500 14px "Outfit";
+}
+
+.gateway-row-6 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  animation: gwIn 0.8s 0.35s ease both;
+}
+
+.gateway-label-8 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 10px 10px 28px;
+  background: var(--mfg-secondary);
+  color: var(--mfg-white);
+  border-radius: 999px;
+  font: 600 18px "Outfit";
+  box-shadow: 0 18px 40px rgba(255, 90, 77, 0.45);
+}
+
+.gateway-shape-8 {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--mfg-white);
+  color: var(--mfg-secondary);
+  display: grid;
+  place-items: center;
+}
+
+.gateway-decoration-14 {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--mfg-white);
+  animation: gwPulse calc(1.8s * var(--sp, 1)) 0.9s ease-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+.gateway-label-9 {
+  font-size: 22px;
+  animation: gwNudge calc(1.4s * var(--sp, 1)) 0.7s ease-in-out infinite;
+  animation-play-state: var(--play, running);
+}
+
+/* Creative — specialized section and decorative styles */
+
+.creative-about-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 110px) clamp(18px, 4vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  gap: 56px;
+  align-items: end;
+}
+
+.creative-about-page-title {
+  font: 700 clamp(44px, 5.4vw, 76px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 20px 0 0;
+  text-wrap: balance;
+}
+
+.creative-about-paragraph {
+  font-size: 19px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0;
+  max-width: 540px;
+}
+
+.creative-about-text {
+  font: 700 56px/1 "Outfit";
+}
+
+.creative-about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 40px;
+  margin-top: 32px;
+}
+
+.creative-about-block-2 {
+  border-top: 2px solid var(--mfg-navy);
+  padding-top: 22px;
+}
+
+.creative-about-text-2 {
+  font: 700 34px/1.1 "Outfit";
+}
+
+.creative-about-text-3 {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  margin-top: 12px;
+}
+
+.creative-about-content-section-3 {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 32px) clamp(56px, 9vw, 120px);
+  width: 100%;
+}
+
+.creative-about-eyebrow-4 {
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: var(--mfg-primary);
+  margin-bottom: 24px;
+}
+
+.creative-about-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.creative-about-card {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.creative-about-row {
+  aspect-ratio: 16/9;
+  background: repeating-linear-gradient(
+    135deg,
+    #e8e5dd 0 12px,
+    #efece5 12px 24px
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 14px;
+  font: 500 11.5px "IBM Plex Mono";
+  color: #7a828e;
+}
+
+.creative-about-block-3 {
+  padding: 24px;
+}
+
+.creative-about-eyebrow-5 {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-primary);
+  letter-spacing: 0.06em;
+}
+
+.creative-about-text-4 {
+  font: 500 22px "Outfit";
+  margin: 8px 0;
+}
+
+.creative-about-text-5 {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--mfg-text-muted);
+}
+
+.creative-contact-hero-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 96px) clamp(18px, 4vw, 32px) clamp(56px, 9vw, 120px);
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 64px;
+}
+
+.creative-contact-page-title {
+  font: 700 clamp(44px, 5vw, 72px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 20px 0 24px;
+  text-wrap: balance;
+}
+
+.creative-contact-paragraph {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  margin: 0 0 40px;
+  max-width: 480px;
+}
+
+.creative-contact-grid {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid #d9d5cb;
+}
+
+.creative-contact-grid-2 {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #d9d5cb;
+}
+
+.creative-contact-label-2 {
+  font-size: 16px;
+}
+
+.creative-contact-label-3 {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.creative-contact-grid-3 {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: clamp(22px, 4vw, 36px);
+  display: grid;
+  gap: 22px;
+  box-shadow: 0 30px 60px rgba(10, 22, 38, 0.08);
+  align-self: start;
+}
+
+.creative-contact-form {
+  display: grid;
+  gap: 22px;
+}
+
+.creative-contact-grid-4 {
+  display: grid;
+  gap: 10px;
+}
+
+.creative-contact-button {
+  padding: 11px 16px;
+  border-radius: 999px;
+  font: 500 14px "Outfit";
+  cursor: pointer;
+  border: 1px solid #d2cec4;
+  background: var(--mfg-white);
+  color: var(--mfg-dark);
+}
+
+.creative-contact-button[data-selected="true"] {
+  border: 1px solid var(--mfg-primary);
+  background: var(--mfg-primary);
+  color: var(--mfg-white);
+}
+
+.creative-contact-input {
+  padding: 15px;
+  border: 1px solid #d2cec4;
+  border-radius: 8px;
+  font: 400 15px "Outfit";
+  min-width: 0;
+  background: #fbfaf7;
+}
+
+.creative-contact-textarea {
+  padding: 15px;
+  border: 1px solid #d2cec4;
+  border-radius: 8px;
+  font: 400 15px/1.5 "Outfit";
+  resize: vertical;
+  background: #fbfaf7;
+}
+
+.creative-contact-paragraph-2 {
+  color: #b91c1c;
+  font-size: 14px;
+  margin: 0;
+}
+
+.creative-contact-button-2 {
+  padding: 18px;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  border: 0;
+  border-radius: 8px;
+  font: 600 16px "Outfit";
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(255, 196, 0, 0.3);
+}
+
+.creative-contact-button-2:hover,
+.creative-contact-button-2:focus-visible {
+  background: #f0b400;
+}
+
+.creative-contact-label-5 {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--mfg-text-light);
+}
+
+.creative-contact-grid-6 {
+  display: grid;
+  gap: 16px;
+  padding: 24px 0;
+  animation: mfin 0.4s ease both;
+}
+
+.creative-contact-label-6 {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  color: var(--mfg-navy);
+}
+
+.creative-contact-eyebrow-2 {
+  font: 500 28px/1.2 "Outfit";
+  letter-spacing: -0.02em;
+}
+
+.creative-contact-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+}
+
+.creative-contact-send-another-button {
+  justify-self: start;
+  padding: 12px 16px;
+  border: 1px solid #d2cec4;
+  background: var(--mfg-white);
+  border-radius: 6px;
+  font: 500 14px "Outfit";
+  cursor: pointer;
+}
+
+.creative-industries-page-title {
+  font: 700 clamp(44px, 5.4vw, 76px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 20px 0 0;
+  max-width: 900px;
+  text-wrap: balance;
+}
+
+.creative-industries-content-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 40px clamp(18px, 4vw, 32px) clamp(56px, 9vw, 120px);
+  width: 100%;
+}
+
+.creative-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 1px;
+  background: #d9d5cb;
+  border: 1px solid #d9d5cb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.creative-industries-stack {
+  background: var(--mfg-creative-bg);
+  padding: clamp(18px, 4vw, 32px) 28px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.creative-industries-stack:hover,
+.creative-industries-stack:focus-visible {
+  background: var(--mfg-white);
+}
+
+.creative-industries-eyebrow-2 {
+  font: 500 23px/1.2 "Outfit";
+  letter-spacing: -0.015em;
+}
+
+.creative-industries-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  flex: 1;
+}
+
+.creative-industries-talk-to-an-link {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.creative-home-brand-icon {
+  position: absolute;
+  right: -120px;
+  bottom: -140px;
+  width: 620px;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.creative-home-container {
+  position: relative;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 88px) clamp(18px, 4vw, 32px) clamp(56px, 9vw, 96px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  gap: 64px;
+  align-items: center;
+}
+
+.creative-home-eyebrow {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  font: 500 12px/1 "IBM Plex Mono";
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.creative-home-page-title {
+  font: 700 clamp(44px, 5.6vw, 80px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 28px 0 0;
+  text-wrap: balance;
+}
+
+.creative-home-paragraph {
+  font-size: 19px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 560px;
+  margin: 28px 0 0;
+  text-wrap: pretty;
+}
+
+.creative-home-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.creative-home-book-a-free-link {
+  padding: 17px 24px;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0 8px 24px rgba(255, 196, 0, 0.35);
+}
+
+.creative-home-book-a-free-link:hover,
+.creative-home-book-a-free-link:focus-visible {
+  background: #f0b400;
+  color: var(--mfg-dark);
+}
+
+.creative-home-see-case-studies-link {
+  padding: 17px 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--mfg-white);
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.creative-home-see-case-studies-link:hover,
+.creative-home-see-case-studies-link:focus-visible {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--mfg-white);
+}
+
+.creative-home-card {
+  background: linear-gradient(180deg, #132944, #0e1f35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  box-shadow:
+    0 40px 80px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.creative-home-row-2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font: 500 12px/1 "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.creative-home-detail {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.creative-home-shape {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+  box-shadow: 0 0 10px var(--mfg-teal);
+}
+
+.creative-home-block {
+  padding: 22px 22px 8px;
+}
+
+.creative-home-text {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 14px;
+}
+
+.creative-home-row-3 {
+  display: flex;
+  gap: 8px;
+  background: var(--mfg-navy);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 6px 6px 6px 16px;
+  align-items: center;
+}
+
+.creative-home-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--mfg-white);
+  font: 400 15px "Outfit";
+  padding: 10px 0;
+}
+
+.creative-home-plan-it-button {
+  border: 0;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  font: 600 14px "Outfit";
+  padding: 12px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.creative-home-plan-it-button:hover,
+.creative-home-plan-it-button:focus-visible {
+  background: #f0b400;
+}
+
+.creative-home-button {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.75);
+  font: 400 12.5px "Outfit";
+  padding: 7px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.creative-home-button:hover,
+.creative-home-button:focus-visible {
+  border-color: var(--mfg-teal);
+  color: var(--mfg-white);
+}
+
+.creative-home-card-2 {
+  margin: 16px 22px 22px;
+  min-height: 256px;
+  border-radius: 10px;
+  background: rgba(5, 13, 24, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 18px;
+}
+
+.creative-home-grid {
+  display: grid;
+  gap: 14px;
+  font: 400 13px/1.5 "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.creative-home-grid-2 {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 12px 16px;
+}
+
+.creative-home-detail-2 {
+  height: 10px;
+  margin-top: 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.creative-home-shape-2 {
+  height: 10px;
+  margin-top: 5px;
+  width: 70%;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.creative-home-shape-3 {
+  height: 10px;
+  margin-top: 5px;
+  width: 55%;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.creative-home-shape-4 {
+  height: 10px;
+  margin-top: 5px;
+  width: 80%;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.creative-home-eyebrow-2 {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-accent);
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.creative-home-text-2 {
+  font: 500 18px/1.3 "Outfit";
+  color: var(--mfg-white);
+  margin-bottom: 12px;
+}
+
+.creative-home-grid-3 {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  padding: 9px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 13.5px;
+  line-height: 1.45;
+  animation: mfin 0.35s ease both;
+}
+
+.creative-home-label {
+  font: 500 11.5px/1.6 "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.creative-home-highlight-3 {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.creative-home-row-5 {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.creative-home-send-plan-to-link {
+  padding: 10px 14px;
+  background: var(--mfg-white);
+  color: var(--mfg-navy);
+  border-radius: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.creative-home-send-plan-to-link:hover,
+.creative-home-send-plan-to-link:focus-visible {
+  background: #dde7ff;
+  color: var(--mfg-navy);
+}
+
+.creative-home-start-over-button {
+  padding: 10px 14px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--mfg-white);
+  border-radius: 6px;
+  font: 500 13.5px "Outfit";
+  cursor: pointer;
+}
+
+.creative-home-eyebrow-3 {
+  font: 700 56px/1 "Outfit";
+  letter-spacing: -0.01em;
+}
+
+.creative-home-container-3 {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 72px clamp(18px, 4vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 48px;
+  align-items: center;
+}
+
+.creative-home-section-title {
+  font: 700 clamp(30px, 3vw, 44px)/1.1 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 16px 0 16px;
+}
+
+.creative-home-paragraph-2 {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  margin: 0;
+  max-width: 480px;
+}
+
+.creative-home-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 16px;
+}
+
+.creative-home-text-3 {
+  font: 700 15px "Outfit";
+  color: var(--mfg-primary);
+}
+
+.creative-home-row-6 {
+  display: flex;
+  gap: 6px;
+  height: 64px;
+}
+
+.creative-home-detail-3 {
+  flex: 1;
+  border-radius: 8px;
+  background: var(--mfg-primary);
+}
+
+.creative-home-detail-4 {
+  flex: 1;
+  border-radius: 8px;
+  background: var(--mfg-secondary);
+  opacity: 0.85;
+}
+
+.creative-home-detail-5 {
+  flex: 1;
+  border-radius: 8px;
+  background: var(--mfg-accent);
+  opacity: 0.85;
+}
+
+.creative-home-detail-6 {
+  flex: 1;
+  border-radius: 8px;
+  background: var(--mfg-teal);
+  opacity: 0.85;
+}
+
+.creative-home-text-4 {
+  font: 600 16px "Outfit";
+}
+
+.creative-home-text-5 {
+  font: 700 15px "Outfit";
+  color: var(--mfg-secondary);
+}
+
+.creative-home-card-3 {
+  height: 64px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    var(--mfg-primary),
+    var(--mfg-secondary) 40%,
+    var(--mfg-accent) 70%,
+    var(--mfg-teal)
+  );
+}
+
+.creative-home-text-6 {
+  font: 700 15px "Outfit";
+  color: var(--mfg-teal);
+}
+
+.creative-home-grid-6 {
+  height: 64px;
+  border-radius: 8px;
+  background: var(--mfg-creative-bg);
+  display: grid;
+  place-items: center;
+}
+
+.creative-home-brand-icon-2 {
+  height: 48px;
+}
+
+.creative-home-container-4 {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 26px clamp(18px, 4vw, 32px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 44px;
+  align-items: center;
+}
+
+.creative-home-label-2 {
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: var(--mfg-text-light);
+}
+
+.creative-home-label-3 {
+  color: #7a828e;
+  font: 600 15px "Outfit";
+  letter-spacing: 0.02em;
+}
+
+.creative-home-three-disciplines-accountable-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 120px) clamp(18px, 4vw, 32px)
+    clamp(56px, 9vw, 100px);
+  width: 100%;
+}
+
+.creative-home-grid-7 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 32px 80px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.creative-home-section-title-2 {
+  font: 700 clamp(34px, 3.8vw, 54px)/1.05 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 18px 0 0;
+  text-wrap: balance;
+}
+
+.creative-home-paragraph-3 {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--mfg-text-muted);
+  margin: 0;
+  max-width: 520px;
+  text-wrap: pretty;
+}
+
+.creative-home-grid-8 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 24px;
+}
+
+.creative-home-action-link {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 14px;
+  padding: clamp(18px, 4vw, 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: var(--mfg-navy);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.creative-home-action-link:hover,
+.creative-home-action-link:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px rgba(10, 22, 38, 0.1);
+  color: var(--mfg-navy);
+}
+
+.creative-home-shape-5 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--mfg-tone, var(--mfg-primary));
+}
+
+.creative-home-eyebrow-6 {
+  font: 500 30px/1.1 "Outfit";
+  letter-spacing: -0.02em;
+}
+
+.creative-home-grid-9 {
+  display: grid;
+  border-top: 1px solid #ece8df;
+}
+
+.creative-home-row-8 {
+  padding: 11px 0;
+  border-bottom: 1px solid #ece8df;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.creative-home-label-5 {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--mfg-primary);
+}
+
+.creative-home-a-process-you-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 120px) clamp(18px, 4vw, 32px);
+  width: 100%;
+}
+
+.creative-home-section-title-3 {
+  font: 700 clamp(32px, 3.4vw, 48px)/1.08 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 18px 0 48px;
+  max-width: 760px;
+  text-wrap: balance;
+}
+
+.creative-home-grid-10 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  border-top: 2px solid var(--mfg-navy);
+}
+
+.creative-home-stack {
+  padding: 28px 28px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.creative-home-row-9 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.creative-home-shape-6 {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  display: grid;
+  place-items: center;
+  font: 500 13px "IBM Plex Mono";
+}
+
+.creative-home-label-6 {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-text-light);
+  letter-spacing: 0.04em;
+}
+
+.creative-home-text-8 {
+  font: 500 20px/1.3 "Outfit";
+}
+
+.creative-home-text-9 {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+}
+
+.creative-home-fluent-in-regulated-section {
+  background: var(--mfg-white);
+  border-top: 1px solid #e4e1d9;
+  border-bottom: 1px solid #e4e1d9;
+}
+
+.creative-home-container-5 {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 100px) clamp(18px, 4vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 48px 80px;
+}
+
+.creative-home-section-title-4 {
+  font: 700 clamp(32px, 3.4vw, 48px)/1.08 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 18px 0 20px;
+  text-wrap: balance;
+}
+
+.creative-home-view-industries-link {
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1.5px solid var(--mfg-primary);
+  padding-bottom: 3px;
+}
+
+.creative-home-row-10 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: flex-start;
+}
+
+.creative-home-action-link-2 {
+  padding: 14px 20px;
+  border: 1px solid #d2cec4;
+  border-radius: 999px;
+  font: 500 16px "Outfit";
+  color: var(--mfg-navy);
+  background: var(--mfg-creative-bg);
+}
+
+.creative-home-action-link-2:hover,
+.creative-home-action-link-2:focus-visible {
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  border-color: var(--mfg-navy);
+}
+
+.creative-brand-strategy-hero-section {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid #e4e1d9;
+}
+
+.creative-brand-strategy-block {
+  position: relative;
+  height: 440px;
+  max-width: 520px;
+  width: 100%;
+  justify-self: center;
+}
+
+.creative-brand-strategy-decoration {
+  position: absolute;
+  left: 0%;
+  top: 0%;
+  width: 64%;
+  height: 42%;
+  border-radius: 18px;
+  background: var(--mfg-accent);
+  color: var(--mfg-dark);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.creative-brand-strategy-label {
+  font: 500 11.5px "IBM Plex Mono";
+  letter-spacing: 0.1em;
+}
+
+.creative-brand-strategy-shape {
+  height: 6px;
+  width: 40%;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.creative-brand-strategy-decoration-2 {
+  position: absolute;
+  left: 9%;
+  top: 16%;
+  width: 64%;
+  height: 42%;
+  border-radius: 18px;
+  background: var(--mfg-secondary);
+  color: var(--mfg-white);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.creative-brand-strategy-shape-2 {
+  height: 6px;
+  width: 52%;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.creative-brand-strategy-decoration-3 {
+  position: absolute;
+  left: 18%;
+  top: 32%;
+  width: 64%;
+  height: 42%;
+  border-radius: 18px;
+  background: var(--mfg-primary);
+  color: var(--mfg-white);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.creative-brand-strategy-shape-3 {
+  height: 6px;
+  width: 64%;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.creative-brand-strategy-decoration-4 {
+  position: absolute;
+  left: 27%;
+  top: 48%;
+  width: 64%;
+  height: 42%;
+  border-radius: 18px;
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 24px 50px rgba(10, 22, 38, 0.18);
+}
+
+.creative-brand-strategy-shape-4 {
+  height: 6px;
+  width: 76%;
+  border-radius: 3px;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.creative-brand-strategy-decoration-5 {
+  position: absolute;
+  right: 0;
+  bottom: 2%;
+  padding: 14px 18px;
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 12px;
+  font: 500 12px/1.5 "IBM Plex Mono";
+  color: var(--mfg-text-light);
+  box-shadow: 0 14px 30px rgba(10, 22, 38, 0.08);
+}
+
+.creative-brand-strategy-label-2 {
+  font: 800 clamp(40px, 4vw, 56px)/1 "Outfit";
+  color: var(--mfg-primary);
+  letter-spacing: -0.04em;
+}
+
+.creative-brand-strategy-card-title {
+  font: 700 clamp(22px, 2.2vw, 28px)/1.2 "Outfit";
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.creative-brand-strategy-paragraph-2 {
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  margin: 0;
+  max-width: 620px;
+}
+
+.creative-brand-strategy-label-3 {
+  font: 800 clamp(40px, 4vw, 56px)/1 "Outfit";
+  color: var(--mfg-secondary);
+  letter-spacing: -0.04em;
+}
+
+.creative-brand-strategy-label-4 {
+  font: 800 clamp(40px, 4vw, 56px)/1 "Outfit";
+  color: var(--mfg-accent);
+  letter-spacing: -0.04em;
+}
+
+.creative-brand-strategy-label-5 {
+  font: 800 clamp(40px, 4vw, 56px)/1 "Outfit";
+  color: var(--mfg-teal);
+  letter-spacing: -0.04em;
+}
+
+.creative-brand-strategy-container-3 {
+  max-width: 1320px;
+  margin: 0 auto;
+  width: 100%;
+  padding: clamp(64px, 8vw, 104px) clamp(18px, 4vw, 32px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 48px 72px;
+}
+
+.creative-brand-strategy-section-title-2 {
+  font: 800 clamp(32px, 3.6vw, 52px)/1.05 "Outfit";
+  letter-spacing: -0.035em;
+  margin: 14px 0 0;
+  max-width: 560px;
+  text-wrap: balance;
+  color: var(--mfg-white);
+}
+
+.creative-brand-strategy-paragraph-3 {
+  font-size: 17px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 22px 0 28px;
+  max-width: 520px;
+}
+
+.creative-brand-strategy-label-6 {
+  padding: 10px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  font: 500 14.5px "Outfit";
+}
+
+.creative-brand-strategy-card {
+  background: #13233a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: clamp(24px, 4vw, 36px);
+}
+
+.creative-brand-strategy-eyebrow-3 {
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: var(--mfg-accent);
+}
+
+.creative-brand-strategy-grid-3 {
+  display: grid;
+  margin-top: 16px;
+}
+
+.creative-brand-strategy-row-4 {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 16.5px;
+}
+
+.creative-brand-strategy-shape-5 {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--mfg-accent);
+  transform: rotate(45deg);
+  flex: 0 0 auto;
+}
+
+.creative-brand-strategy-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 20px;
+}
+
+.creative-brand-strategy-stack {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.creative-brand-strategy-card-title-2 {
+  font: 700 28px/1.15 "Outfit";
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.creative-brand-strategy-stack-2 {
+  background: var(--mfg-accent);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--mfg-dark);
+}
+
+.creative-brand-strategy-label-8 {
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+}
+
+.creative-brand-strategy-explore-brand-identity-link {
+  font-weight: 600;
+  color: var(--mfg-dark);
+  border-bottom: 1.5px solid var(--mfg-dark);
+  align-self: flex-start;
+  padding-bottom: 2px;
+}
+
+.creative-content-marketing-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+}
+
+.creative-logo-design-row-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.creative-logo-design-label-6 {
+  padding: 10px 15px;
+  border: 1px solid #c9c4b8;
+  border-radius: 999px;
+  font: 500 14.5px "Outfit";
+}
+
+.creative-services-page-title {
+  font: 700 clamp(44px, 5.4vw, 76px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 20px 0 0;
+  max-width: 980px;
+  text-wrap: balance;
+}
+
+.creative-services-content-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 40px clamp(18px, 4vw, 32px) clamp(56px, 9vw, 120px);
+  width: 100%;
+  display: grid;
+  gap: 24px;
+}
+
+.creative-services-grid {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: clamp(22px, 4vw, 40px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 40px;
+}
+
+.creative-services-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.creative-services-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.creative-services-shape {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--mfg-tone, var(--mfg-primary));
+}
+
+.creative-services-label {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-text-light);
+  letter-spacing: 0.06em;
+}
+
+.creative-services-eyebrow-2 {
+  font: 500 40px/1.05 "Outfit";
+  letter-spacing: -0.025em;
+}
+
+.creative-services-text {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  max-width: 440px;
+}
+
+.creative-services-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 1px;
+  background: #ece8df;
+  border: 1px solid #ece8df;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.creative-services-action-link {
+  background: #fbfaf7;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--mfg-navy);
+  text-decoration: none;
+  transition: background 0.25s ease;
+  cursor: pointer;
+}
+
+.creative-services-action-link:hover,
+.creative-services-action-link:focus-visible {
+  background: var(--mfg-blue-soft);
+}
+
+.creative-services-text-2 {
+  font: 500 16px/1.3 "Outfit";
+}
+
+.creative-services-text-3 {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--mfg-text-light);
+}
+
+.creative-services-text-4 {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mfg-primary);
+}
+
+.creative-print-advertising-section-title-2 {
+  font: 800 clamp(32px, 3.6vw, 52px)/1.05 "Outfit";
+  letter-spacing: -0.035em;
+  margin: 14px 0 14px;
+  max-width: 720px;
+  text-wrap: balance;
+}
+
+.creative-print-advertising-paragraph-3 {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--mfg-text-muted);
+  margin: 0;
+  max-width: 620px;
+}
+
+.creative-print-advertising-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.creative-print-advertising-card-3 {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 14px;
+  padding: 26px;
+}
+
+.creative-print-advertising-text {
+  font: 700 21px "Outfit";
+  margin: 10px 0 8px;
+}
+
+.creative-print-advertising-eyebrow-6 {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-secondary);
+  letter-spacing: 0.08em;
+}
+
+.creative-print-advertising-eyebrow-7 {
+  font: 500 12px "IBM Plex Mono";
+  color: #b88a00;
+  letter-spacing: 0.08em;
+}
+
+.creative-print-advertising-eyebrow-8 {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--mfg-teal);
+  letter-spacing: 0.08em;
+}
+
+.creative-ui-ux-design-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.creative-work-page-title {
+  font: 700 clamp(44px, 5.4vw, 76px)/1.02 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 20px 0 40px;
+  max-width: 900px;
+  text-wrap: balance;
+}
+
+.creative-work-button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  font: 500 14px "Outfit";
+  cursor: pointer;
+  border: 1px solid #d2cec4;
+  background: var(--mfg-white);
+  color: var(--mfg-navy);
+}
+
+.creative-work-button[data-selected="true"] {
+  border: 1px solid var(--mfg-navy);
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+}
+
+.creative-work-content-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 24px clamp(18px, 4vw, 32px) clamp(56px, 9vw, 120px);
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+  gap: 40px 28px;
+}
+
+.creative-work-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--mfg-navy);
+  animation: mfin 0.3s ease both;
+}
+
+.creative-work-card:hover,
+.creative-work-card:focus-visible {
+  color: var(--mfg-primary);
+}
+
+.creative-work-row-2 {
+  aspect-ratio: 4/3;
+  border-radius: 10px;
+  background: repeating-linear-gradient(
+    135deg,
+    #e8e5dd 0 12px,
+    #efece5 12px 24px
+  );
+  border: 1px solid #ddd9cf;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 16px;
+  font: 500 11.5px "IBM Plex Mono";
+  color: #7a828e;
+  position: relative;
+  overflow: hidden;
+}
+
+.creative-work-highlight-2 {
+  padding: 4px 8px;
+  background: var(--mfg-white);
+  border-radius: 4px;
+  color: var(--mfg-navy);
+  position: relative;
+}
+
+.creative-work-label {
+  font: 500 12px "Outfit";
+  padding: 5px 10px;
+  border: 1px solid #d2cec4;
+  border-radius: 999px;
+  color: var(--mfg-text-muted);
+}
+
+.creative-work-section-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.creative-work-section-section-title {
+  font: 700 clamp(32px, 3.4vw, 48px)/1.08 "Outfit";
+  letter-spacing: -0.03em;
+  margin: 18px 0 0;
+}
+
+.creative-work-section-all-case-studies-link {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--mfg-white);
+  border-bottom: 1.5px solid var(--mfg-accent);
+  padding-bottom: 3px;
+}
+
+.creative-work-section-all-case-studies-link:hover,
+.creative-work-section-all-case-studies-link:focus-visible {
+  color: var(--mfg-accent);
+}
+
+.creative-work-section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 28px;
+}
+
+.creative-work-section-link {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--mfg-white);
+}
+
+.creative-work-section-link:hover,
+.creative-work-section-link:focus-visible {
+  color: var(--mfg-teal);
+}
+
+.creative-work-section-row-2 {
+  aspect-ratio: 4/3;
+  border-radius: 10px;
+  background: repeating-linear-gradient(
+    135deg,
+    #13263f 0 12px,
+    #102138 12px 24px
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  font: 500 11.5px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.creative-work-section-eyebrow-2 {
+  font: 500 12px "IBM Plex Mono";
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.creative-work-section-label {
+  font: 500 12px "Outfit";
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Industries — specialized section and decorative styles */
+
+.industry-content {
+  background: var(--mfg-creative-bg);
+  color: var(--mfg-navy);
+  font-family: "Outfit", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.industry-healthcare-page-title {
+  font: 800 clamp(42px, 5.2vw, 76px)/1.02 "Outfit";
+  letter-spacing: -0.04em;
+  margin: 18px 0 0;
+  text-wrap: balance;
+}
+
+.industry-healthcare-block-2 {
+  position: relative;
+  min-height: 460px;
+}
+
+.industry-healthcare-decoration-2 {
+  position: absolute;
+  left: -14px;
+  bottom: 28px;
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+  border-radius: 14px;
+  padding: 18px 20px;
+  max-width: 280px;
+  box-shadow: 0 20px 40px rgba(10, 22, 38, 0.25);
+  pointer-events: none;
+}
+
+.industry-healthcare-eyebrow-2 {
+  font: 500 11px "IBM Plex Mono";
+  letter-spacing: 0.08em;
+  color: var(--mfg-teal);
+}
+
+.industry-healthcare-text {
+  font: 600 16px/1.45 "Outfit";
+  margin-top: 8px;
+}
+
+.industry-healthcare-paragraph-2 {
+  font: 700 clamp(26px, 3vw, 42px)/1.2 "Outfit";
+  letter-spacing: -0.025em;
+  margin: 16px 0 0;
+  max-width: 980px;
+  text-wrap: balance;
+}
+
+.industry-healthcare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0;
+  margin-top: 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.industry-healthcare-stack-2 {
+  padding: 24px 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.industry-healthcare-row-3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.industry-healthcare-shape {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mfg-primary);
+}
+
+.industry-healthcare-label {
+  font: 500 11.5px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.industry-healthcare-text-3 {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.industry-healthcare-shape-2 {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mfg-secondary);
+}
+
+.industry-healthcare-shape-3 {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mfg-accent);
+}
+
+.industry-healthcare-shape-4 {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+}
+
+.industry-healthcare-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.industry-healthcare-stack-3 {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: inset 0 4px 0 var(--mfg-primary);
+}
+
+.industry-healthcare-card-title {
+  font: 700 24px/1.2 "Outfit";
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.industry-healthcare-stack-4 {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: inset 0 4px 0 var(--mfg-secondary);
+}
+
+.industry-healthcare-stack-5 {
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 16px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: inset 0 4px 0 var(--mfg-teal);
+}
+
+.industry-healthcare-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 40px 64px;
+  align-items: start;
+}
+
+.industry-healthcare-paragraph-4 {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--mfg-text-muted);
+  margin: 20px 0 0;
+  max-width: 480px;
+}
+
+.industry-healthcare-row-4 {
+  padding: 16px 18px;
+  background: var(--mfg-white);
+  border: 1px solid #e1ddd3;
+  border-radius: 12px;
+  font: 600 15.5px "Outfit";
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.industry-healthcare-row-5 {
+  margin-top: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: var(--mfg-navy);
+  color: var(--mfg-white);
+}
+
+.industry-healthcare-label-3 {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--mfg-teal);
+  color: var(--mfg-navy);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  flex: 0 0 auto;
+}
+
+.industry-healthcare-text-4 {
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.industry-healthcare-healthcare-marketing-answered-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  width: 100%;
+  padding: clamp(64px, 8vw, 104px) clamp(18px, 4vw, 32px) 0;
+  padding-bottom: 40px;
+}
+
+.industry-healthcare-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 40px 64px;
+}
+
+.industry-healthcare-section-title-3 {
+  font: 800 clamp(32px, 3.6vw, 52px)/1.05 "Outfit";
+  letter-spacing: -0.035em;
+  margin: 14px 0 0;
+  max-width: 420px;
+  text-wrap: balance;
+  color: inherit;
+}
+
+.industry-nonprofit-and-public-sector-marketing-decoration {
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: #e8e5dd;
+}
+
+.industry-nonprofit-and-public-sector-marketing-decoration-2 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  background-image:
+    url("/assets/industries/non-profit-1.jfif"),
+    url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* IT solutions — specialized section and decorative styles */
+
+.it-home-hero-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.it-home-decoration {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#e3e8f2 1px, transparent 1px),
+    linear-gradient(90deg, #e3e8f2 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 80% 30%, #000 10%, transparent 65%);
+  -webkit-mask-image: radial-gradient(
+    ellipse at 80% 30%,
+    #000 10%,
+    transparent 65%
+  );
+}
+
+.it-home-container {
+  position: relative;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: clamp(56px, 9vw, 80px) clamp(18px, 4vw, 32px) clamp(56px, 9vw, 88px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 500px), 1fr));
+  gap: 56px;
+  align-items: center;
+}
+
+.it-home-card {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 14px 8px 8px;
+  background: var(--mfg-white);
+  border: 1px solid var(--mfg-border);
+  border-radius: 999px;
+  font: 500 13.5px "Outfit";
+  color: #2a3445;
+  box-shadow: 0 4px 14px rgba(11, 18, 32, 0.05);
+}
+
+.it-home-label {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--mfg-dark);
+  color: var(--mfg-white);
+  font: 600 11.5px "IBM Plex Mono";
+}
+
+.it-home-page-title {
+  font: 800 clamp(46px, 5.8vw, 86px)/1 "Outfit";
+  letter-spacing: -0.04em;
+  margin: 26px 0 0;
+  text-wrap: balance;
+}
+
+.it-home-scope-my-project-link {
+  padding: 17px 24px;
+  background: var(--mfg-primary);
+  color: var(--mfg-white);
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16.5px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0 14px 30px rgba(13, 91, 215, 0.35);
+}
+
+.it-home-scope-my-project-link:hover,
+.it-home-scope-my-project-link:focus-visible {
+  background: #0a4bb5;
+  color: var(--mfg-white);
+}
+
+.it-home-capability-statement-link {
+  padding: 17px 22px;
+  background: var(--mfg-white);
+  border: 1.5px solid var(--mfg-border-strong);
+  color: var(--mfg-dark);
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16.5px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.it-home-capability-statement-link:hover,
+.it-home-capability-statement-link:focus-visible {
+  border-color: var(--mfg-primary);
+  color: var(--mfg-primary);
+}
+
+.it-home-label-2 {
+  font: 500 11px "IBM Plex Mono";
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: var(--mfg-blue-soft);
+  color: var(--mfg-primary);
+}
+
+.it-home-it-hero-bento {
+  display: grid;
+  grid-auto-rows: 118px;
+  gap: 14px;
+}
+
+.it-home-it-hero-big {
+  grid-row: span 2;
+  background: var(--mfg-dark);
+  border-radius: 14px;
+  padding: 22px;
+  color: var(--mfg-white);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 30px 60px rgba(11, 18, 32, 0.25);
+  overflow: hidden;
+  position: relative;
+}
+
+.it-home-row-2 {
+  display: flex;
+  justify-content: space-between;
+  font: 500 12px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.it-home-shape {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mfg-teal);
+  box-shadow: 0 0 8px var(--mfg-teal);
+  animation: itBlink 1.6s infinite;
+}
+
+.it-home-row-3 {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.it-home-text {
+  font: 700 34px/1 "Outfit";
+}
+
+.it-home-label-3 {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.it-home-text-2 {
+  font: 500 11px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 6px;
+}
+
+.it-home-text-3 {
+  font: 700 34px/1 "Outfit";
+  color: var(--mfg-accent);
+}
+
+.it-home-label-4 {
+  font-size: 18px;
+}
+
+.it-home-text-4 {
+  font: 700 34px/1 "Outfit";
+  color: var(--mfg-teal);
+}
+
+.it-home-row-4 {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.it-home-detail-2 {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  transform-origin: bottom;
+}
+
+.it-home-detail-2[data-bar="1"] {
+  height: 30%;
+  background: var(--mfg-primary);
+  animation: itBar 1.6s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="2"] {
+  height: 67%;
+  background: var(--mfg-teal);
+  animation: itBar 1.95s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="3"] {
+  height: 39%;
+  background: var(--mfg-accent);
+  animation: itBar 2.3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="4"] {
+  height: 76%;
+  background: var(--mfg-secondary);
+  animation: itBar 2.65s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="5"] {
+  height: 48%;
+  background: var(--mfg-primary);
+  animation: itBar 3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="6"] {
+  height: 85%;
+  background: var(--mfg-teal);
+  animation: itBar 1.6s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="7"] {
+  height: 57%;
+  background: var(--mfg-accent);
+  animation: itBar 1.95s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="8"] {
+  height: 94%;
+  background: var(--mfg-secondary);
+  animation: itBar 2.3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="9"] {
+  height: 66%;
+  background: var(--mfg-primary);
+  animation: itBar 2.65s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="10"] {
+  height: 38%;
+  background: var(--mfg-teal);
+  animation: itBar 3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="11"] {
+  height: 75%;
+  background: var(--mfg-accent);
+  animation: itBar 1.6s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="12"] {
+  height: 47%;
+  background: var(--mfg-secondary);
+  animation: itBar 1.95s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="13"] {
+  height: 84%;
+  background: var(--mfg-primary);
+  animation: itBar 2.3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="14"] {
+  height: 56%;
+  background: var(--mfg-teal);
+  animation: itBar 2.65s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="15"] {
+  height: 93%;
+  background: var(--mfg-accent);
+  animation: itBar 3s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="16"] {
+  height: 65%;
+  background: var(--mfg-secondary);
+  animation: itBar 1.6s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="17"] {
+  height: 37%;
+  background: var(--mfg-primary);
+  animation: itBar 1.95s ease-in-out infinite;
+}
+
+.it-home-detail-2[data-bar="18"] {
+  height: 74%;
+  background: var(--mfg-teal);
+  animation: itBar 2.3s ease-in-out infinite;
+}
+
+.it-home-decoration-2 {
+  position: absolute;
+  right: 16px;
+  bottom: 12px;
+  font: 500 10.5px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.it-home-it-hero-small {
+  grid-row: span 1;
+  background: var(--mfg-white);
+  border: 1px solid var(--mfg-border);
+  border-top: 4px solid var(--mfg-teal);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--mfg-dark);
+}
+
+.it-home-label-5 {
+  font: 500 11px "IBM Plex Mono";
+  letter-spacing: 0.06em;
+  color: var(--mfg-text-light);
+}
+
+.it-home-label-6 {
+  font: 700 22px/1.1 "Outfit";
+}
+
+.it-home-it-hero-small-2 {
+  grid-row: span 1;
+  background: var(--mfg-white);
+  border: 1px solid var(--mfg-border);
+  border-top: 4px solid var(--mfg-primary);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--mfg-dark);
+}
+
+.it-home-it-hero-mid {
+  grid-row: span 1;
+  background: var(--mfg-primary);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--mfg-white);
+}
+
+.it-home-label-7 {
+  font: 500 11px "IBM Plex Mono";
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.it-home-it-hero-mid-2 {
+  grid-row: span 1;
+  background: var(--mfg-white);
+  border: 1px solid var(--mfg-border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font: 500 12.5px/1.6 "IBM Plex Mono";
+  color: #2a3445;
+}
+
+.it-home-highlight-2 {
+  color: var(--mfg-teal);
+}
+
+.it-home-detail-3 {
+  animation: itBlink 1s steps(1) infinite;
+}
+
+.it-home-content-section {
+  background: var(--mfg-white);
+  border-top: 1px solid #e5e9f2;
+  border-bottom: 1px solid #e5e9f2;
+  overflow: hidden;
+}
+
+.it-home-row-5 {
+  display: flex;
+  width: max-content;
+  animation: itMarq 40s linear infinite;
+}
+
+.it-home-label-8 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 26px;
+  font: 600 17px "Outfit";
+  color: #2a3445;
+  white-space: nowrap;
+}
+
+.it-home-shape-2 {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--mfg-tone, var(--mfg-primary));
+}
+
+.it-work-section-work-section {
+  background: var(--mfg-dark);
+  color: var(--mfg-white);
+}
+
+.it-work-section-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.it-work-section-section-title {
+  font: 800 clamp(34px, 3.8vw, 54px)/1.05 "Outfit";
+  letter-spacing: -0.035em;
+  margin: 14px 0 0;
+}
+
+.it-work-section-all-case-studies-link {
+  font-weight: 600;
+  font-size: 15.5px;
+  color: var(--mfg-accent);
+  text-decoration: none;
+}
+
+.it-work-section-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 22px;
+}
+
+.it-work-section-card {
+  background: #121b2e;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: var(--mfg-white);
+  transition: transform 0.25s;
+}
+
+.it-work-section-card:hover,
+.it-work-section-card:focus-visible {
+  transform: translateY(-5px);
+}
+
+.it-work-section-row-2 {
+  aspect-ratio: 16/10;
+  background: #16213a;
+  border-bottom: 3px solid var(--mfg-tone, var(--mfg-primary));
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+}
+
+.it-work-section-decoration {
+  position: absolute;
+  inset: 18px 18px 46px;
+  border-radius: 12px;
+  background: repeating-linear-gradient(
+    135deg,
+    #1b2742 0 12px,
+    #18233b 12px 24px
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: grid;
+  place-items: center;
+  font: 500 12px "IBM Plex Mono";
+  color: rgba(255, 255, 255, 0.45);
+  overflow: hidden;
+}
+
+.it-work-section-label {
+  position: relative;
+  font: 500 11.5px "IBM Plex Mono";
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--mfg-dark);
+  color: var(--mfg-white);
+}
+
+.it-work-section-stack {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.it-work-section-eyebrow-2 {
+  font: 700 21px/1.3 "Outfit";
+  letter-spacing: -0.015em;
+}
+
+.it-work-section-label-2 {
+  font: 500 12.5px "Outfit";
+  padding: 5px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Animations and responsive section behavior */
+@keyframes gwFloatA {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate(14px, -18px) rotate(-2deg);
+  }
+}
+@keyframes gwFloatB {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(4deg);
+  }
+  50% {
+    transform: translate(-16px, 12px) rotate(8deg);
+  }
+}
+@keyframes gwFloatC {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10px, 16px);
+  }
+}
+@keyframes gwScan {
+  0% {
+    top: 8%;
+  }
+  100% {
+    top: 92%;
+  }
+}
+@keyframes gwNudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
+}
+@keyframes gwPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+@keyframes gwBlink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+@keyframes gwMarq {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes gwOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes gwIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 959px) {
+  .gateway .orbit-desktop {
+    display: none !important;
+  }
+  .gateway .orbit-mobile {
+    display: flex !important;
+  }
+  .gateway .gateway-panel {
+    flex-basis: 100% !important;
+    min-height: max(540px, var(--mh)) !important;
+  }
+}
+@media (max-width: 480px) {
+  .gateway .gateway-panel {
+    gap: 40px;
+    min-height: 620px !important;
+  }
+  .gateway .orbit-mobile {
+    flex-wrap: wrap;
+  }
+  .gateway .gateway-panel h1 {
+    font-size: clamp(44px, 12vw, 58px) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gateway,
+  .gateway * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@keyframes mfin {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes itMarq {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes itIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes itBlink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes itBar {
+  0%,
+  100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}

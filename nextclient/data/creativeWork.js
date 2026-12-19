@@ -9,6 +9,7 @@ export const creativeWork = [
     services: ["brand-strategy", "brand-identity"],
     tags: ["Brand Strategy", "Identity"],
     img: "Identity system",
+    // image: "/assets/creative-services/My Jmart PC.jfif",
   },
   {
     pillar: "Performance",

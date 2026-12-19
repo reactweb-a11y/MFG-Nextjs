@@ -1,3 +1,4 @@
+// Optional: image: "/assets/work/your-image.webp" (used in every portfolio view).
 // Add new portfolio projects here. Homepage shows the first three.
 // Use exact service route slugs in services for service-page case studies.
 export const creativeWork = [
@@ -5,7 +6,7 @@ export const creativeWork = [
     pillar: "Branding",
     ind: "HEALTHCARE",
     title: "A calmer identity for a multi-location health network",
-    services: ["2d-3d-animation","brand-strategy", "brand-identity"],
+    services: ["brand-strategy", "brand-identity"],
     tags: ["Brand Strategy", "Identity"],
     img: "Identity system",
   },
@@ -13,7 +14,7 @@ export const creativeWork = [
     pillar: "Performance",
     ind: "DENTAL · PHOENIX",
     title: "Filling chairs across a growing dental group",
-    services: ["2d-3d-animation","search-engine-marketing", "search-engine-optimization"],
+    services: ["search-engine-marketing", "search-engine-optimization"],
     tags: ["SEM", "Local SEO"],
     img: "Campaign dashboard",
   },

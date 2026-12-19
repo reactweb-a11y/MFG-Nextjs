@@ -19,7 +19,6 @@ export default function ITLayout({ children }) {
 @keyframes itIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes itBlink{0%,100%{opacity:1}50%{opacity:.25}}
 @keyframes itBar{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
-@keyframes itSpin{to{transform:rotate(360deg)}}
 `}</style>
       <Header />
       <main style={{ flex: 1, minWidth: 0 }}>{children}</main>

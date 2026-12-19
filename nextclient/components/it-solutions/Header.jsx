@@ -1,7 +1,5 @@
-
 "use client";
 
-import React from "react";
 import Link from "next/link";
 import useHeaderNavigation from "../common/useHeaderNavigation";
 
@@ -12,7 +10,7 @@ const goContact = `${goHome}/contact`;
 const nav = [
   { label: "Home", href: goHome },
   { label: "Services", href: `${goHome}/services` },
-  { label: "AI Scope", href: `${goHome}/ai-scope` },
+  { label: "Quick Scope", href: `${goHome}/ai-scope` },
   { label: "Government", href: `${goHome}/government` },
   { label: "Work", href: `${goHome}/work` },
   { label: "Process", href: `${goHome}/process` },
@@ -20,8 +18,16 @@ const nav = [
 
 export default function Header() {
   const {
-    pathname, wide, narrow, menuOpen, hovered, setHovered,
-    ctaHovered, setCtaHovered, toggleMenu, closeMenu,
+    pathname,
+    wide,
+    narrow,
+    menuOpen,
+    hovered,
+    setHovered,
+    ctaHovered,
+    setCtaHovered,
+    toggleMenu,
+    closeMenu,
   } = useHeaderNavigation(1100);
 
   // Active navigation
@@ -30,24 +36,15 @@ export default function Header() {
       return pathname === goHome || pathname === `${goHome}/`;
     }
 
-    return (
-      pathname === href ||
-      pathname?.startsWith(`${href}/`)
-    );
+    return pathname === href || pathname?.startsWith(`${href}/`);
   };
 
   // Desktop navigation styling
   const navStyle = (href) => ({
     padding: "9px 13px",
     borderRadius: "8px",
-    color:
-      isActive(href) || hovered === href
-        ? "#0D5BD7"
-        : "#2A3445",
-    background:
-      isActive(href) || hovered === href
-        ? "#EEF3FF"
-        : "transparent",
+    color: isActive(href) || hovered === href ? "#0D5BD7" : "#2A3445",
+    background: isActive(href) || hovered === href ? "#EEF3FF" : "transparent",
     fontWeight: isActive(href) ? 600 : 500,
     textDecoration: "none",
     whiteSpace: "nowrap",
@@ -60,9 +57,7 @@ export default function Header() {
     borderRadius: "6px",
     borderBottom: "1px solid #EDF1F7",
     color: isActive(href) ? "#0D5BD7" : "#0B1220",
-    background: isActive(href)
-      ? "#EEF3FF"
-      : "transparent",
+    background: isActive(href) ? "#EEF3FF" : "transparent",
     font: "600 18px 'Outfit', sans-serif",
     textDecoration: "none",
   });
@@ -70,13 +65,8 @@ export default function Header() {
   // CTA styling
   const ctaStyle = {
     padding: "13px 20px",
-    background:
-      ctaHovered || isActive(goContact)
-        ? "#0A4BB5"
-        : "#0D5BD7",
-    outline: isActive(goContact)
-      ? "2px solid #0D5BD7"
-      : "none",
+    background: ctaHovered || isActive(goContact) ? "#0A4BB5" : "#0D5BD7",
+    outline: isActive(goContact) ? "2px solid #0D5BD7" : "none",
     outlineOffset: "3px",
     borderRadius: "10px",
     color: "#fff",
@@ -139,17 +129,12 @@ export default function Header() {
                   boxShadow: "0 0 8px #00BFA6",
                 }}
               />
-
               SAM.gov registration
             </span>
 
-            <span>
-              NAICS 541511 · 541512 · 541519
-            </span>
+            <span>NAICS 541511 · 541512 · 541519</span>
 
-            <span>
-              Section 508 · NIST 800-53
-            </span>
+            <span>Section 508 · NIST 800-53</span>
           </div>
 
           <Link
@@ -238,11 +223,7 @@ export default function Header() {
                     key={item.href}
                     href={item.href}
                     style={navStyle(item.href)}
-                    aria-current={
-                      isActive(item.href)
-                        ? "page"
-                        : undefined
-                    }
+                    aria-current={isActive(item.href) ? "page" : undefined}
                     onMouseEnter={() => {
                       setHovered(item.href);
                     }}
@@ -260,11 +241,7 @@ export default function Header() {
               <Link
                 href={goContact}
                 style={ctaStyle}
-                aria-current={
-                  isActive(goContact)
-                    ? "page"
-                    : undefined
-                }
+                aria-current={isActive(goContact) ? "page" : undefined}
                 onMouseEnter={() => {
                   setCtaHovered(true);
                 }}
@@ -284,9 +261,7 @@ export default function Header() {
             <button
               type="button"
               onClick={toggleMenu}
-              aria-label={
-                menuOpen ? "Close menu" : "Open menu"
-              }
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="it-mobile-menu"
               style={{
@@ -365,11 +340,7 @@ export default function Header() {
                 href={item.href}
                 onClick={closeMenu}
                 style={mobileNavStyle(item.href)}
-                aria-current={
-                  isActive(item.href)
-                    ? "page"
-                    : undefined
-                }
+                aria-current={isActive(item.href) ? "page" : undefined}
               >
                 {item.label}
               </Link>
@@ -380,11 +351,7 @@ export default function Header() {
             <Link
               href={goContact}
               onClick={closeMenu}
-              aria-current={
-                isActive(goContact)
-                  ? "page"
-                  : undefined
-              }
+              aria-current={isActive(goContact) ? "page" : undefined}
               style={{
                 ...ctaStyle,
                 marginTop: "14px",

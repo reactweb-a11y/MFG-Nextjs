@@ -108,8 +108,9 @@ export default function WorkSection() {
                   style={{
                     aspectRatio: "4/3",
                     borderRadius: "10px",
-                    background:
-                      "repeating-linear-gradient(135deg,#13263F 0 12px,#102138 12px 24px)",
+                    background: w.image
+                      ? `center / cover no-repeat url("${w.image}")`
+                      : "repeating-linear-gradient(135deg,#13263F 0 12px,#102138 12px 24px)",
                     border: "1px solid rgba(255,255,255,.08)",
                     display: "flex",
                     alignItems: "flex-end",
@@ -118,9 +119,7 @@ export default function WorkSection() {
                     color: "rgba(255,255,255,.4)",
                   }}
                 >
-                  {"[ "}
-                  {w.img}
-                  {" ]"}
+                  {!w.image && w.img}
                 </div>
                 <div
                   style={{

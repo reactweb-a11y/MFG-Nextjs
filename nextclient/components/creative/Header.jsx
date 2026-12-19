@@ -1,7 +1,5 @@
-
 "use client";
 
-import React from "react";
 import Link from "next/link";
 import useHeaderNavigation from "../common/useHeaderNavigation";
 
@@ -20,8 +18,16 @@ const nav = [
 
 export default function Header() {
   const {
-    pathname, wide, narrow, menuOpen, hovered, setHovered,
-    ctaHovered, setCtaHovered, toggleMenu, closeMenu,
+    pathname,
+    wide,
+    narrow,
+    menuOpen,
+    hovered,
+    setHovered,
+    ctaHovered,
+    setCtaHovered,
+    toggleMenu,
+    closeMenu,
   } = useHeaderNavigation(1100);
 
   // Active navigation
@@ -30,10 +36,7 @@ export default function Header() {
       return pathname === goHome || pathname === `${goHome}/`;
     }
 
-    return (
-      pathname === href ||
-      pathname?.startsWith(`${href}/`)
-    );
+    return pathname === href || pathname?.startsWith(`${href}/`);
   };
 
   // Desktop navigation styling
@@ -62,9 +65,7 @@ export default function Header() {
     borderRadius: "6px",
     borderBottom: "1px solid rgba(255,255,255,.08)",
     color: isActive(href) ? "#FFC400" : "#fff",
-    background: isActive(href)
-      ? "rgba(255,196,0,.10)"
-      : "transparent",
+    background: isActive(href) ? "rgba(255,196,0,.10)" : "transparent",
     font: "600 18px 'Outfit', sans-serif",
     textDecoration: "none",
   });
@@ -119,9 +120,7 @@ export default function Header() {
           >
             <span>EST. 2010</span>
 
-            <span>
-              SAN RAMON, CA · TEMPE, AZ · MUMBAI
-            </span>
+            <span>SAN RAMON, CA · TEMPE, AZ · MUMBAI</span>
           </div>
 
           <Link
@@ -214,11 +213,7 @@ export default function Header() {
                     key={item.href}
                     href={item.href}
                     style={navStyle(item.href)}
-                    aria-current={
-                      isActive(item.href)
-                        ? "page"
-                        : undefined
-                    }
+                    aria-current={isActive(item.href) ? "page" : undefined}
                     onMouseEnter={() => {
                       setHovered(item.href);
                     }}
@@ -255,9 +250,7 @@ export default function Header() {
             <button
               type="button"
               onClick={toggleMenu}
-              aria-label={
-                menuOpen ? "Close menu" : "Open menu"
-              }
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="creative-mobile-menu"
               style={{
@@ -336,11 +329,7 @@ export default function Header() {
                 href={item.href}
                 onClick={closeMenu}
                 style={mobileNavStyle(item.href)}
-                aria-current={
-                  isActive(item.href)
-                    ? "page"
-                    : undefined
-                }
+                aria-current={isActive(item.href) ? "page" : undefined}
               >
                 {item.label}
               </Link>

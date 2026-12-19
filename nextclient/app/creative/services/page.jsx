@@ -1,11 +1,118 @@
 "use client";
 import React from "react";
 import Link from "next/link";
-import { getCreativeValues } from "../../../components/creative/useCreative";
-import GrowthCta from "../../../components/creative/GrowthCta";
 
-export default function ServicesPage(props = {}) {
-  const { pillars } = getCreativeValues(props);
+const pillars = [
+  {
+    n: "01",
+    name: "Creative Solutions",
+    color: "#FF5A4D",
+    outcome: "ATTENTION",
+    line: "Ideas made visible — marks, interfaces, films and print people remember.",
+    items: [
+      {
+        t: "Logo Designing",
+        d: "Distinctive marks built to scale from favicon to signage.",
+        go: "/creative/services/logo-design",
+      },
+      {
+        t: "UI / UX Designing",
+        d: "Research-led interfaces for sites and apps that convert.",
+        go: "/creative/services/ui-ux-design",
+      },
+      {
+        t: "Creative Designing",
+        d: "Campaign key visuals, social, packaging and collateral.",
+        go: "/creative/services/creative-design",
+      },
+      {
+        t: "2D / 3D Animation",
+        d: "Explainers and motion systems that make complex simple.",
+        go: "/creative/services/2d-3d-animation",
+      },
+      {
+        t: "Corporate Films & TVCs",
+        d: "Script-to-screen production for brand films and broadcast.",
+        go: "/creative/services/corporate-films-tvcs",
+      },
+      {
+        t: "Print Ads",
+        d: "Press, outdoor and point-of-sale that read in a glance.",
+        go: "/creative/services/print-advertising",
+      },
+    ],
+  },
+  {
+    n: "02",
+    name: "Branding Solutions",
+    color: "#0D5BD7",
+    outcome: "CLARITY",
+    line: "Positioning, identity and systems that make every touchpoint unmistakably yours.",
+    items: [
+      {
+        t: "Brand Strategy",
+        d: "Positioning, audience insight and a story worth repeating.",
+        go: "/creative/services/brand-strategy",
+      },
+      {
+        t: "Brand Identity",
+        d: "Visual and verbal identity systems, built to flex.",
+        go: "/creative/services/brand-identity",
+      },
+      {
+        t: "Brand Guidelines",
+        d: "Clear, usable rules that keep every team on-brand.",
+        go: "/creative/services/brand-guidelines",
+      },
+      {
+        t: "Brand Architecture",
+        d: "Order for portfolios, sub-brands and acquisitions.",
+        go: "/creative/services/brand-architecture",
+      },
+      {
+        t: "Campaign Ideation",
+        d: "Big platform ideas that travel across every channel.",
+        go: "/creative/services/campaign-ideation",
+      },
+    ],
+  },
+  {
+    n: "03",
+    name: "Performance Marketing",
+    color: "#00BFA6",
+    outcome: "GROWTH",
+    line: "Search, social, email and content — engineered for measurable ROI.",
+    items: [
+      {
+        t: "Search Engine Marketing",
+        d: "Paid search that captures demand at the right cost.",
+        go: "/creative/services/search-engine-marketing",
+      },
+      {
+        t: "Search Engine Optimization",
+        d: "Technical, content and local SEO that compounds.",
+        go: "/creative/services/search-engine-optimization",
+      },
+      {
+        t: "Social Media Advertising",
+        d: "Paid social built on creative testing.",
+        go: "/creative/services/social-media-advertising",
+      },
+      {
+        t: "Email Marketing",
+        d: "Lifecycle journeys that nurture and retain.",
+        go: "/creative/services/email-marketing",
+      },
+      {
+        t: "Content Marketing",
+        d: "Editorial programs that earn trust and traffic.",
+        go: "/creative/services/content-marketing",
+      },
+    ],
+  },
+];
+
+export default function ServicesPage() {
   return (
     <>
       <section
@@ -187,7 +294,120 @@ export default function ServicesPage(props = {}) {
         ))}
       </section>
 
-      <GrowthCta />
+      <section
+        style={{ padding: "0 clamp(18px,4vw,32px) clamp(56px,9vw,100px)" }}
+      >
+        <div
+          style={{
+            maxWidth: "1320px",
+            margin: "0 auto",
+            background: "#FF5A4D",
+            color: "#fff",
+            borderRadius: "18px",
+            padding: "clamp(36px,6vw,72px) clamp(22px,5vw,56px)",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: "32px",
+            alignItems: "center",
+            justifyContent: "space-between",
+            position: "relative",
+            overflow: "hidden",
+          }}
+        >
+          <div
+            style={{
+              position: "absolute",
+              right: "-80px",
+              top: "-80px",
+              width: "360px",
+              height: "360px",
+              borderRadius: "50%",
+              border: "1px solid rgba(255,255,255,.25)",
+            }}
+          ></div>
+          <div
+            style={{
+              position: "absolute",
+              right: "30px",
+              bottom: "-60px",
+              width: "160px",
+              height: "160px",
+              borderRadius: "50%",
+              background: "#FFC400",
+            }}
+          ></div>
+          <div
+            style={{
+              position: "absolute",
+              right: "150px",
+              bottom: "-90px",
+              width: "120px",
+              height: "120px",
+              borderRadius: "50%",
+              background: "#0D5BD7",
+            }}
+          ></div>
+          <div
+            style={{
+              position: "absolute",
+              right: "250px",
+              top: "-50px",
+              width: "90px",
+              height: "90px",
+              borderRadius: "50%",
+              background: "#00BFA6",
+            }}
+          ></div>
+          <h2
+            style={{
+              position: "relative",
+              font: "700 clamp(34px,3.8vw,56px)/1.04 'Outfit'",
+              letterSpacing: "-.03em",
+              margin: "0",
+              maxWidth: "720px",
+              textWrap: "balance",
+            }}
+          >
+            {"Your brand has a next chapter. Let's write it."}
+          </h2>
+          <Link
+            href="/creative/contact"
+            style={{
+              position: "relative",
+              padding: "18px 26px",
+              background: "#fff",
+              color: "#0A1626",
+              borderRadius: "8px",
+              fontWeight: "600",
+              fontSize: "16px",
+            }}
+            onMouseEnter={(e) =>
+              Object.assign(e.currentTarget.style, {
+                background: "#0A1626",
+                color: "#fff",
+              })
+            }
+            onMouseLeave={(e) => {
+              const base = {
+                position: "relative",
+                padding: "18px 26px",
+                background: "#fff",
+                color: "#0A1626",
+                borderRadius: "8px",
+                fontWeight: "600",
+                fontSize: "16px",
+              };
+              Object.keys({ background: "#0A1626", color: "#fff" }).forEach(
+                (k) => {
+                  e.currentTarget.style[k] = base[k] ?? "";
+                },
+              );
+            }}
+          >
+            {"Book a free growth audit →"}
+          </Link>
+        </div>
+      </section>
     </>
   );
 }

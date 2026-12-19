@@ -1,7 +1,5 @@
-
 "use client";
 
-import React from "react";
 import Link from "next/link";
 import useHeaderNavigation from "./common/useHeaderNavigation";
 
@@ -27,8 +25,16 @@ const cta = {
 
 export default function HomeHeader() {
   const {
-    pathname, wide, narrow, menuOpen, hovered, setHovered,
-    ctaHovered, setCtaHovered, toggleMenu, closeMenu,
+    pathname,
+    wide,
+    narrow,
+    menuOpen,
+    hovered,
+    setHovered,
+    ctaHovered,
+    setCtaHovered,
+    toggleMenu,
+    closeMenu,
   } = useHeaderNavigation(1024, { resetCtaOnRoute: false });
 
   // Active navigation
@@ -37,10 +43,7 @@ export default function HomeHeader() {
       return pathname === goHome;
     }
 
-    return (
-      pathname === href ||
-      pathname?.startsWith(`${href}/`)
-    );
+    return pathname === href || pathname?.startsWith(`${href}/`);
   };
 
   const hasNavigation = showNavigation || showCTA;
@@ -52,14 +55,8 @@ export default function HomeHeader() {
   const navStyle = (href) => ({
     padding: "9px 13px",
     borderRadius: "8px",
-    color:
-      isActive(href) || hovered === href
-        ? "#0D5BD7"
-        : "#2A3445",
-    background:
-      isActive(href) || hovered === href
-        ? "#EEF3FF"
-        : "transparent",
+    color: isActive(href) || hovered === href ? "#0D5BD7" : "#2A3445",
+    background: isActive(href) || hovered === href ? "#EEF3FF" : "transparent",
     fontSize: "15px",
     fontWeight: isActive(href) ? 600 : 500,
     textDecoration: "none",
@@ -72,19 +69,14 @@ export default function HomeHeader() {
     borderRadius: "8px",
     borderBottom: "1px solid #EDF1F7",
     color: isActive(href) ? "#0D5BD7" : "#0B1220",
-    background: isActive(href)
-      ? "#EEF3FF"
-      : "transparent",
+    background: isActive(href) ? "#EEF3FF" : "transparent",
     font: "600 18px 'Outfit', sans-serif",
     textDecoration: "none",
   });
 
   const ctaStyle = {
     padding: "13px 20px",
-    background:
-      ctaHovered || isActive(cta.href)
-        ? "#0A4BB5"
-        : "#0D5BD7",
+    background: ctaHovered || isActive(cta.href) ? "#0A4BB5" : "#0D5BD7",
     borderRadius: "10px",
     color: "#fff",
     fontSize: "15px",
@@ -198,11 +190,7 @@ export default function HomeHeader() {
                       key={item.href}
                       href={item.href}
                       style={navStyle(item.href)}
-                      aria-current={
-                        isActive(item.href)
-                          ? "page"
-                          : undefined
-                      }
+                      aria-current={isActive(item.href) ? "page" : undefined}
                       onMouseEnter={() => {
                         setHovered(item.href);
                       }}
@@ -222,11 +210,7 @@ export default function HomeHeader() {
                 <Link
                   href={cta.href}
                   style={ctaStyle}
-                  aria-current={
-                    isActive(cta.href)
-                      ? "page"
-                      : undefined
-                  }
+                  aria-current={isActive(cta.href) ? "page" : undefined}
                   onMouseEnter={() => {
                     setCtaHovered(true);
                   }}
@@ -249,9 +233,7 @@ export default function HomeHeader() {
             <button
               type="button"
               onClick={toggleMenu}
-              aria-label={
-                menuOpen ? "Close menu" : "Open menu"
-              }
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
               aria-controls="gateway-mobile-menu"
               style={{
@@ -333,11 +315,7 @@ export default function HomeHeader() {
                   href={item.href}
                   onClick={closeMenu}
                   style={mobileNavStyle(item.href)}
-                  aria-current={
-                    isActive(item.href)
-                      ? "page"
-                      : undefined
-                  }
+                  aria-current={isActive(item.href) ? "page" : undefined}
                 >
                   {item.label}
                 </Link>
@@ -356,11 +334,7 @@ export default function HomeHeader() {
                   textAlign: "center",
                   boxShadow: "none",
                 }}
-                aria-current={
-                  isActive(cta.href)
-                    ? "page"
-                    : undefined
-                }
+                aria-current={isActive(cta.href) ? "page" : undefined}
               >
                 {cta.label} →
               </Link>

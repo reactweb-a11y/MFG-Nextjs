@@ -1,10 +1,9 @@
 import "./globals.css";
-import { Toaster } from "react-hot-toast";
-
 
 export const metadata = {
   title: {
-    default: "Digital Marketing & Advertising Agency in Global | Mindframe Global",
+    default:
+      "Digital Marketing & Advertising Agency in Global | Mindframe Global",
     template: "%s | Mindframe Global",
   },
   description:
@@ -12,7 +11,9 @@ export const metadata = {
   keywords:
     "digital marketing agency, advertising agency Global, web development, mobile app development, branding services, media buying, SEO company",
   authors: [{ name: "Mindframe Global" }],
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://mindframeglobal.com"),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_BASE_URL || "https://mindframeglobal.com",
+  ),
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -50,25 +51,17 @@ export default function RootLayout({ children }) {
     <html lang="en" data-scroll-behavior="smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body>
-        <Toaster
-          position="top-right"
-          toastOptions={{
-            duration: 4000,
-            style: { background: "#363636", color: "#fff" },
-            success: { style: { background: "#10b981" } },
-            error: { style: { background: "#ef4444" } },
-          }}
-        />
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
-

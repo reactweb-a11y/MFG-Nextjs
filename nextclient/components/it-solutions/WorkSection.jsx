@@ -1,47 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { itSolutionWork } from "../../data/itSolutionWork";
 
-const work = [
-  {
-    ind: "HEALTHCARE",
-    title: "Patient portal rebuilt for accessibility and speed",
-    tags: ["Web", "508"],
-    img: "Portal screens",
-    c: "#0D5BD7",
-  },
-  {
-    ind: "FINANCIAL SERVICES",
-    title: "CRM consolidation for a multi-branch lender",
-    tags: ["CRM", "Data"],
-    img: "CRM dashboard",
-    c: "#00BFA6",
-  },
-  {
-    ind: "ENTERPRISE",
-    title: "Cloud migration with zero downtime",
-    tags: ["Cloud", "Security"],
-    img: "Architecture diagram",
-    c: "#FFC400",
-  },
-
-  // Add more projects here
-];
-
-export default function WorkSection() {
-  const pathname = usePathname();
-
-  const isHomePage = pathname === "/it-solutions" ||
-                     pathname === "/it-solutions/";
-
-  const showViewAll = isHomePage;
-
-  const visibleWork = isHomePage
-    ? work.slice(0, 3)
-    : work;
-
-    
+export default function WorkSection({ home = false }) {
+  const showViewAll = home;
+  const visibleWork = home ? itSolutionWork.slice(0, 3) : itSolutionWork;
 
   return (
     <section
@@ -108,8 +72,7 @@ export default function WorkSection() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit,minmax(min(100%,360px),1fr))",
+            gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,360px),1fr))",
             gap: "22px",
           }}
         >
@@ -149,8 +112,9 @@ export default function WorkSection() {
                     position: "absolute",
                     inset: "18px 18px 46px",
                     borderRadius: "12px",
-                    background:
-                      "repeating-linear-gradient(135deg,#1B2742 0 12px,#18233B 12px 24px)",
+                    background: w.image
+                      ? `center / cover no-repeat url("${w.image}")`
+                      : "repeating-linear-gradient(135deg,#1B2742 0 12px,#18233B 12px 24px)",
                     border: "1px solid rgba(255,255,255,.08)",
                     display: "grid",
                     placeItems: "center",
@@ -158,7 +122,7 @@ export default function WorkSection() {
                     color: "rgba(255,255,255,.45)",
                   }}
                 >
-                  [ {w.img} ]
+                  {!w.image && w.img}
                 </div>
 
                 <span

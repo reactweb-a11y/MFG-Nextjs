@@ -102,11 +102,11 @@ export default function AboutPage() {
           {offices.map((o, index) => (
             <React.Fragment key={index}>
               <div className="creative-about-card">
-                <div className="creative-about-row">
+                {/* <div className="creative-about-row">
                   {"[ "}
                   {o.city}
                   {" office photo ]"}
-                </div>
+                </div> */}
                 <div className="creative-about-block-3">
                   <div className="creative-about-eyebrow-5">{o.role}</div>
                   <div className="creative-about-text-4">{o.city}</div>

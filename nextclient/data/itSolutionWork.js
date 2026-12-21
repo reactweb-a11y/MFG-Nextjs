@@ -8,6 +8,7 @@ export const itSolutionWork = [
     img: "Portal screens",
     c: "blue",
     services: ["web-development"],
+    image: "/assets/works/our-work-immunomate.jpeg",
   },
   {
     ind: "FINANCIAL SERVICES",
@@ -16,6 +17,7 @@ export const itSolutionWork = [
     img: "CRM dashboard",
     c: "teal",
     services: ["crm-development", "database-management-mining"],
+    image: "/assets/works/our-work-dashboard.jpeg",
   },
   {
     ind: "ENTERPRISE",
@@ -24,5 +26,6 @@ export const itSolutionWork = [
     img: "Architecture diagram",
     c: "yellow",
     services: ["cloud-computing", "cyber-security"],
+    image: "/assets/works/our-work-gic.jpeg",
   },
 ];

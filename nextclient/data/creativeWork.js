@@ -9,7 +9,7 @@ export const creativeWork = [
     services: ["brand-strategy", "brand-identity"],
     tags: ["Brand Strategy", "Identity"],
     img: "Identity system",
-    // image: "/assets/creative-services/My Jmart PC.jfif",
+    image: "/assets/works/HEALTHCARE.jpeg",
   },
   {
     pillar: "Performance",
@@ -18,6 +18,7 @@ export const creativeWork = [
     services: ["search-engine-marketing", "search-engine-optimization"],
     tags: ["SEM", "Local SEO"],
     img: "Campaign dashboard",
+    image: "/assets/works/DENTAL.jpeg",
   },
   {
     pillar: "Creative",
@@ -26,6 +27,7 @@ export const creativeWork = [
     services: ["corporate-films-tvcs", "creative-design"],
     tags: ["TVC", "Packaging"],
     img: "TVC still",
+    image: "/assets/works/FMCG.jpeg",
   },
   {
     pillar: "Branding",
@@ -34,6 +36,7 @@ export const creativeWork = [
     services: ["brand-architecture", "brand-guidelines"],
     tags: ["Architecture", "Guidelines"],
     img: "Brand hierarchy",
+    image: "/assets/works/FINANCIAL SERVICES.jpeg",
   },
   {
     pillar: "Creative",
@@ -42,6 +45,7 @@ export const creativeWork = [
     services: ["2d-3d-animation"],
     tags: ["2D Animation", "Social"],
     img: "Animation frames",
+    image: "/assets/works/TRAVEL.jpeg",
   },
   {
     pillar: "Performance",
@@ -50,6 +54,7 @@ export const creativeWork = [
     services: ["social-media-advertising", "email-marketing"],
     tags: ["Paid Social", "Email"],
     img: "Ad set",
+    image: "/assets/works/REAL ESTATE.jpeg",
   },
   {
     pillar: "Creative",
@@ -58,6 +63,7 @@ export const creativeWork = [
     services: ["print-advertising", "creative-design"],
     tags: ["Print Ads", "OOH"],
     img: "Outdoor poster",
+    image: "/assets/works/FOOD & BEVERAGE.jpeg",
   },
   {
     pillar: "Branding",
@@ -66,6 +72,7 @@ export const creativeWork = [
     services: ["campaign-ideation"],
     tags: ["Campaign Ideation"],
     img: "Campaign key visual",
+    image: "/assets/works/NON-PROFIT.jpeg",
   },
   {
     pillar: "Performance",
@@ -74,5 +81,6 @@ export const creativeWork = [
     services: ["content-marketing", "search-engine-optimization"],
     tags: ["Content", "SEO"],
     img: "Editorial layouts",
+    image: "/assets/works/SAAS.jpeg",
   },
 ];
